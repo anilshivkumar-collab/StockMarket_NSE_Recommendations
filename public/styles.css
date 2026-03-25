@@ -1,0 +1,533 @@
+﻿:root {
+  --bg: #f6f7f3;
+  --panel: #ffffff;
+  --text: #0f172a;
+  --muted: #526072;
+  --accent: #005f73;
+  --accent-soft: #d9f1f3;
+  --up: #0b8a49;
+  --down: #b93131;
+  --border: #dde2e8;
+  --shadow: 0 12px 35px rgba(17, 24, 39, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  background: radial-gradient(circle at 20% 20%, #f8fcf8, var(--bg));
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+  background: rgba(246, 247, 243, 0.9);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #264056;
+  border: 1px solid transparent;
+  padding: 7px 11px;
+  border-radius: 9px;
+  font-size: 0.9rem;
+}
+
+.nav-link:hover {
+  border-color: var(--border);
+  background: #f2f7f8;
+}
+
+.nav-link.active {
+  color: white;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.bg-shape {
+  position: fixed;
+  border-radius: 999px;
+  filter: blur(38px);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.bg-one {
+  width: 360px;
+  height: 360px;
+  background: #cdeccf;
+  top: -120px;
+  left: -80px;
+}
+
+.bg-two {
+  width: 420px;
+  height: 420px;
+  background: #cae8ef;
+  right: -120px;
+  bottom: -140px;
+}
+
+.header {
+  max-width: 1100px;
+  margin: 28px auto 18px;
+  padding: 0 16px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  letter-spacing: 0.3px;
+}
+
+.header p {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto 50px;
+  padding: 0 16px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: var(--shadow);
+}
+
+#searchInput {
+  flex: 1;
+  min-width: 230px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+}
+
+#searchInput:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+#refreshBtn {
+  border: none;
+  background: var(--accent);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#refreshBtn:hover {
+  opacity: 0.93;
+}
+
+#refreshRecommendationBtn {
+  border: none;
+  background: var(--accent);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#refreshRecommendationBtn:hover {
+  opacity: 0.93;
+}
+
+#refreshSimulatorBtn {
+  border: none;
+  background: var(--accent);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#refreshSimulatorBtn:hover {
+  opacity: 0.93;
+}
+
+#refreshSimulatorBtn:disabled,
+#refreshRecommendationBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#metaText {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.table-wrap {
+  margin-top: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  overflow: auto;
+}
+
+.recommendation-panel {
+  margin-top: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 12px;
+}
+
+.recommendation-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.recommendation-head h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+#recommendationMeta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+#recommendationTable th {
+  background: #f2f8f9;
+}
+
+.recommendation-probability {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.recommendation-fallback {
+  color: var(--muted);
+  text-align: center;
+}
+
+.advanced-panel {
+  margin-top: 16px;
+}
+
+.advanced-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 0 4px 8px;
+}
+
+.advanced-head h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+#advancedRecommendationMeta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.advanced-classification {
+  font-weight: 700;
+}
+
+.advanced-classification.buy {
+  color: var(--up);
+}
+
+.advanced-classification.sell {
+  color: var(--down);
+}
+
+.simulator-account-grid {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.metric-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 12px;
+}
+
+.metric-card h3 {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.metric-card p {
+  margin: 7px 0 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.simulator-control-grid {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.simulator-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 12px;
+}
+
+.simulator-card h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.simulator-card p {
+  margin: 6px 0 10px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.simulator-form {
+  display: grid;
+  gap: 8px;
+}
+
+.simulator-form label {
+  font-size: 0.85rem;
+  color: #2f465a;
+  font-weight: 600;
+}
+
+.simulator-form input {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.94rem;
+}
+
+.simulator-form input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.simulator-form button {
+  border: none;
+  background: var(--accent);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.simulator-form button:hover {
+  opacity: 0.93;
+}
+
+.buy-preview {
+  margin: 2px 0 2px;
+  color: #30485d;
+  font-size: 0.9rem;
+}
+
+.simulator-message {
+  min-height: 22px;
+  margin: 12px 4px 0;
+  font-size: 0.92rem;
+}
+
+.simulator-message.success {
+  color: var(--up);
+}
+
+.simulator-message.error {
+  color: var(--down);
+}
+
+.simulator-message.neutral {
+  color: var(--muted);
+}
+
+.pnl-up {
+  color: var(--up);
+  font-weight: 700;
+}
+
+.pnl-down {
+  color: var(--down);
+  font-weight: 700;
+}
+
+.sell-action {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.sell-qty-input {
+  width: 72px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 0.86rem;
+}
+
+.sell-qty-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.sell-btn {
+  border: none;
+  background: #c96d14;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sell-btn:hover {
+  opacity: 0.93;
+}
+
+.sell-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  background: #f7fafc;
+  text-align: left;
+  font-size: 0.83rem;
+  letter-spacing: 0.4px;
+  color: #3f4f62;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+}
+
+tbody td {
+  padding: 11px 14px;
+  border-bottom: 1px solid #edf2f7;
+  font-size: 0.92rem;
+}
+
+tbody tr:hover {
+  background: #f8fbfd;
+}
+
+.symbol {
+  font-weight: 700;
+}
+
+.change.up,
+.pchange.up {
+  color: var(--up);
+  font-weight: 700;
+}
+
+.change.down,
+.pchange.down {
+  color: var(--down);
+  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  .nav-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-links {
+    width: 100%;
+  }
+
+  .nav-link {
+    text-align: center;
+    flex: 1;
+  }
+
+  .toolbar {
+    align-items: stretch;
+  }
+
+  #metaText {
+    margin-left: 0;
+  }
+
+  .recommendation-head {
+    align-items: stretch;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,71 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NSE Stock Prices</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-one"></div>
+    <div class="bg-shape bg-two"></div>
+
+    <nav class="top-nav">
+      <div class="nav-inner">
+        <a class="brand" href="/">NSE Dashboard</a>
+        <div class="nav-links">
+          <a class="nav-link active" href="/">Stocks</a>
+          <a class="nav-link" href="/recommendations.html">Recommendations</a>
+          <a class="nav-link" href="/simulator.html">Simulator</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="header">
+      <h1>NSE Stock Prices</h1>
+      <p>Latest available NSE equity market snapshot.</p>
+    </header>
+
+    <main class="container">
+      <section class="toolbar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search by symbol or company name"
+          autocomplete="off"
+        />
+        <button id="refreshBtn">Refresh</button>
+        <span id="metaText">Loading...</span>
+      </section>
+
+      <section class="table-wrap">
+        <table id="stocksTable">
+          <thead>
+            <tr>
+              <th data-key="symbol">Symbol</th>
+              <th data-key="meta.companyName">Company</th>
+              <th data-key="lastPrice">Last Price</th>
+              <th data-key="change">Change</th>
+              <th data-key="pChange">% Change</th>
+              <th data-key="totalTradedVolume">Volume</th>
+            </tr>
+          </thead>
+          <tbody id="stocksBody"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <template id="rowTemplate">
+      <tr>
+        <td class="symbol"></td>
+        <td class="company"></td>
+        <td class="price"></td>
+        <td class="change"></td>
+        <td class="pchange"></td>
+        <td class="volume"></td>
+      </tr>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

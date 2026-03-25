@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NSE Simulator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-one"></div>
+    <div class="bg-shape bg-two"></div>
+
+    <nav class="top-nav">
+      <div class="nav-inner">
+        <a class="brand" href="/">NSE Dashboard</a>
+        <div class="nav-links">
+          <a class="nav-link" href="/">Stocks</a>
+          <a class="nav-link" href="/recommendations.html">Recommendations</a>
+          <a class="nav-link active" href="/simulator.html">Simulator</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="header">
+      <h1>Simulator</h1>
+      <p>Practice virtual investing with fake INR balance and live NSE prices.</p>
+    </header>
+
+    <main class="container">
+      <section class="toolbar">
+        <button id="refreshSimulatorBtn">Refresh Simulator</button>
+        <span id="simulatorMeta">Loading simulator...</span>
+      </section>
+
+      <section class="simulator-account-grid">
+        <article class="metric-card">
+          <h3>Cash Balance</h3>
+          <p id="cashBalanceValue">-</p>
+        </article>
+        <article class="metric-card">
+          <h3>Invested Value</h3>
+          <p id="investedValueValue">-</p>
+        </article>
+        <article class="metric-card">
+          <h3>Current Value</h3>
+          <p id="currentValueValue">-</p>
+        </article>
+        <article class="metric-card">
+          <h3>Total Equity</h3>
+          <p id="totalEquityValue">-</p>
+        </article>
+        <article class="metric-card">
+          <h3>Total P/L</h3>
+          <p id="totalPnlValue">-</p>
+        </article>
+      </section>
+
+      <section class="simulator-control-grid">
+        <article class="simulator-card">
+          <h2>Accounts</h2>
+          <p>Add fake INR funds for simulation trading.</p>
+          <form id="depositForm" class="simulator-form">
+            <label for="depositAmount">Amount (INR)</label>
+            <input
+              id="depositAmount"
+              type="number"
+              step="0.01"
+              min="1"
+              placeholder="e.g. 100000"
+              required
+            />
+            <button type="submit">Add Funds</button>
+          </form>
+        </article>
+
+        <article class="simulator-card">
+          <h2>Buy Stock</h2>
+          <p>Buy using your fake INR balance at current market rate.</p>
+          <form id="buyForm" class="simulator-form">
+            <label for="buySymbol">Symbol</label>
+            <input
+              id="buySymbol"
+              type="text"
+              placeholder="e.g. RELIANCE"
+              list="symbolOptions"
+              autocomplete="off"
+              required
+            />
+            <datalist id="symbolOptions"></datalist>
+
+            <label for="buyQuantity">Quantity</label>
+            <input id="buyQuantity" type="number" min="1" step="1" value="1" required />
+
+            <p class="buy-preview">
+              Price: <strong id="buyPricePreview">-</strong> |
+              Order Value: <strong id="buyCostPreview">-</strong>
+            </p>
+
+            <button type="submit">Buy</button>
+          </form>
+        </article>
+      </section>
+
+      <p id="simulatorMessage" class="simulator-message"></p>
+
+      <section class="table-wrap">
+        <table id="portfolioTable">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Company</th>
+              <th>Qty</th>
+              <th>Avg Buy</th>
+              <th>Buy Value</th>
+              <th>Current Price</th>
+              <th>Current Value</th>
+              <th>P/L</th>
+              <th>P/L %</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="portfolioBody"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="simulator.js"></script>
+  </body>
+</html>

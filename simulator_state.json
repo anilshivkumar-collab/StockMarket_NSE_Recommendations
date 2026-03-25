@@ -1,0 +1,608 @@
+{
+  "cashBalance": 8327.800000000003,
+  "positions": {
+    "CRIZAC": {
+      "symbol": "CRIZAC",
+      "companyName": "Crizac Limited",
+      "quantity": 1,
+      "totalCost": 241.5,
+      "createdAt": 1770888726812,
+      "updatedAt": 1770888726812
+    },
+    "ITC": {
+      "symbol": "ITC",
+      "companyName": "ITC Limited",
+      "quantity": 1,
+      "totalCost": 318.1,
+      "createdAt": 1770891052758,
+      "updatedAt": 1770891052758
+    },
+    "AUSOMENT": {
+      "symbol": "AUSOMENT",
+      "companyName": "Ausom Enterprise Limited",
+      "quantity": 1,
+      "totalCost": 109,
+      "createdAt": 1770891715333,
+      "updatedAt": 1770891715333
+    },
+    "SHARDAMOTR": {
+      "symbol": "SHARDAMOTR",
+      "companyName": "Sharda Motor Industries Limited",
+      "quantity": 13,
+      "totalCost": 10479.8,
+      "createdAt": 1770912979941,
+      "updatedAt": 1773727854769
+    },
+    "NATCOPHARM": {
+      "symbol": "NATCOPHARM",
+      "companyName": "Natco Pharma Limited",
+      "quantity": 3,
+      "totalCost": 2634,
+      "createdAt": 1771312551569,
+      "updatedAt": 1771312551569
+    },
+    "RELIANCE": {
+      "symbol": "RELIANCE",
+      "companyName": "Reliance Industries Limited",
+      "quantity": 10,
+      "totalCost": 14341,
+      "createdAt": 1771312571830,
+      "updatedAt": 1771312571830
+    },
+    "HBLENGINE": {
+      "symbol": "HBLENGINE",
+      "companyName": "HBL Engineering Limited",
+      "quantity": 5,
+      "totalCost": 3687,
+      "createdAt": 1771312609881,
+      "updatedAt": 1771312609881
+    }
+  },
+  "liveQuotes": {
+    "CRIZAC": {
+      "symbol": "CRIZAC",
+      "yahooSymbol": "CRIZAC.NS",
+      "companyName": "CRIZAC LIMITED",
+      "lastPrice": 202.29,
+      "source": "yahoo_chart_api",
+      "updatedAt": 1773727864244
+    },
+    "ITC": {
+      "symbol": "ITC",
+      "yahooSymbol": "ITC.NS",
+      "companyName": "ITC Limited",
+      "lastPrice": 313.6,
+      "source": "yahoo_chart_api",
+      "updatedAt": 1772292057998
+    },
+    "AUSOMENT": {
+      "symbol": "AUSOMENT",
+      "yahooSymbol": "AUSOMENT.NS",
+      "companyName": "AuSom Enterprise Limited",
+      "lastPrice": 101,
+      "source": "yahoo_chart_api",
+      "updatedAt": 1773727864247
+    },
+    "SHARDAMOTR": {
+      "symbol": "SHARDAMOTR",
+      "yahooSymbol": "SHARDAMOTR.NS",
+      "companyName": "Sharda Motor Industries Limited",
+      "lastPrice": 768.15,
+      "source": "yahoo_chart_api",
+      "updatedAt": 1773727864349
+    },
+    "NATCOPHARM": {
+      "symbol": "NATCOPHARM",
+      "yahooSymbol": "NATCOPHARM.NS",
+      "companyName": "NATCO Pharma Limited",
+      "lastPrice": 934.8,
+      "source": "yahoo_chart_api",
+      "updatedAt": 1773727864346
+    },
+    "RELIANCE": {
+      "symbol": "RELIANCE",
+      "yahooSymbol": "RELIANCE.NS",
+      "companyName": "Reliance Industries Limited",
+      "lastPrice": 1389.8,
+      "source": "yahoo_chart_api",
+      "updatedAt": 1773727864550
+    },
+    "HBLENGINE": {
+      "symbol": "HBLENGINE",
+      "yahooSymbol": "HBLENGINE.NS",
+      "companyName": "HBL ENGINEERING LTD",
+      "lastPrice": 659.85,
+      "source": "yahoo_chart_api",
+      "updatedAt": 1773727864447
+    }
+  },
+  "transactions": [
+    {
+      "id": "1770798600801_i6i3ca",
+      "timestamp": 1770798600801,
+      "type": "DEPOSIT",
+      "amount": 10000
+    },
+    {
+      "id": "1770798619031_m6del9",
+      "timestamp": 1770798619031,
+      "type": "BUY",
+      "symbol": "MONARCH",
+      "companyName": "Monarch Networth Capital Limited",
+      "quantity": 1,
+      "price": 302,
+      "amount": 302
+    },
+    {
+      "id": "1770801077642_y85m87",
+      "timestamp": 1770801077642,
+      "type": "BUY",
+      "symbol": "SHARDAMOTR",
+      "companyName": "Sharda Motor Industries Limited",
+      "quantity": 4,
+      "price": 934,
+      "amount": 3736
+    },
+    {
+      "id": "1770801094012_rm7ms5",
+      "timestamp": 1770801094012,
+      "type": "BUY",
+      "symbol": "CHAMBLFERT",
+      "companyName": "Chambal Fertilizers & Chemicals Limited",
+      "quantity": 4,
+      "price": 453.5,
+      "amount": 1814
+    },
+    {
+      "id": "1770821308230_gzh4o9",
+      "timestamp": 1770821308230,
+      "type": "SELL",
+      "symbol": "SHARDAMOTR",
+      "companyName": "Sharda Motor Industries Limited",
+      "quantity": 1,
+      "price": 953,
+      "amount": 953,
+      "realizedPnl": 19
+    },
+    {
+      "id": "1770821309165_88izch",
+      "timestamp": 1770821309165,
+      "type": "SELL",
+      "symbol": "CHAMBLFERT",
+      "companyName": "Chambal Fertilizers & Chemicals Limited",
+      "quantity": 1,
+      "price": 469,
+      "amount": 469,
+      "realizedPnl": 15.5
+    },
+    {
+      "id": "1770821309868_j1xp07",
+      "timestamp": 1770821309868,
+      "type": "SELL",
+      "symbol": "SHARDAMOTR",
+      "companyName": "Sharda Motor Industries Limited",
+      "quantity": 1,
+      "price": 953,
+      "amount": 953,
+      "realizedPnl": 19
+    },
+    {
+      "id": "1770821312898_8tivmx",
+      "timestamp": 1770821312898,
+      "type": "SELL",
+      "symbol": "CHAMBLFERT",
+      "companyName": "Chambal Fertilizers & Chemicals Limited",
+      "quantity": 1,
+      "price": 469,
+      "amount": 469,
+      "realizedPnl": 15.5
+    },
+    {
+      "id": "1770821313448_23xpjh",
+      "timestamp": 1770821313448,
+      "type": "SELL",
+      "symbol": "SHARDAMOTR",
+      "companyName": "Sharda Motor Industries Limited",
+      "quantity": 1,
+      "price": 953,
+      "amount": 953,
+      "realizedPnl": 19
+    },
+    {
+      "id": "1770821314169_7g4nqh",
+      "timestamp": 1770821314169,
+      "type": "SELL",
+      "symbol": "CHAMBLFERT",
+      "companyName": "Chambal Fertilizers & Chemicals Limited",
+      "quantity": 1,
+      "price": 469,
+      "amount": 469,
+      "realizedPnl": 15.5
+    },
+    {
+      "id": "1770821314763_lq70hc",
+      "timestamp": 1770821314763,
+      "type": "SELL",
+      "symbol": "SHARDAMOTR",
+      "companyName": "Sharda Motor Industries Limited",
+      "quantity": 1,
+      "price": 953,
+      "amount": 953,
+      "realizedPnl": 19
+    },
+    {
+      "id": "1770821315565_o7nfbg",
+      "timestamp": 1770821315565,
+      "type": "SELL",
+      "symbol": "CHAMBLFERT",
+      "companyName": "Chambal Fertilizers & Chemicals Limited",
+      "quantity": 1,
+      "price": 469,
+      "amount": 469,
+      "realizedPnl": 15.5
+    },
+    {
+      "id": "1770821316814_9vf00d",
+      "timestamp": 1770821316814,
+      "type": "SELL",
+      "symbol": "MONARCH",
+      "companyName": "Monarch Networth Capital Limited",
+      "quantity": 1,
+      "price": 302.2,
+      "amount": 302.2,
+      "realizedPnl": 0.2
+    },
+    {
+      "id": "1770823338039_a0scbs",
+      "timestamp": 1770823338039,
+      "type": "BUY",
+      "symbol": "OFSS",
+      "companyName": "Oracle Financial Services Software Limited",
+      "quantity": 1,
+      "price": 7214.5,
+      "amount": 7214.5
+    },
+    {
+      "id": "1770823360435_wf8beq",
+      "timestamp": 1770823360435,
+      "type": "BUY",
+      "symbol": "CHAMBLFERT",
+      "companyName": "Chambal Fertilizers & Chemicals Limited",
+      "quantity": 1,
+      "price": 469,
+      "amount": 469
+    },
+    {
+      "id": "1770823379329_nrumfe",
+      "timestamp": 1770823379329,
+      "type": "BUY",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747
+    },
+    {
+      "id": "1770877003652_a8pymf",
+      "timestamp": 1770877003652,
+      "type": "DEPOSIT",
+      "amount": 10000
+    },
+    {
+      "id": "1770877015933_p7e6gt",
+      "timestamp": 1770877015933,
+      "type": "BUY",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747
+    },
+    {
+      "id": "1770877021694_cfz256",
+      "timestamp": 1770877021694,
+      "type": "BUY",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747
+    },
+    {
+      "id": "1770877024959_0hqhb1",
+      "timestamp": 1770877024959,
+      "type": "BUY",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 2,
+      "price": 1747,
+      "amount": 3494
+    },
+    {
+      "id": "1770877029112_zss6dn",
+      "timestamp": 1770877029112,
+      "type": "BUY",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747
+    },
+    {
+      "id": "1770877036748_vgrdtd",
+      "timestamp": 1770877036748,
+      "type": "DEPOSIT",
+      "amount": 10000
+    },
+    {
+      "id": "1770877044944_qnb161",
+      "timestamp": 1770877044944,
+      "type": "BUY",
+      "symbol": "HBLENGINE",
+      "companyName": "HBL Engineering Limited",
+      "quantity": 1,
+      "price": 771.9,
+      "amount": 771.9
+    },
+    {
+      "id": "1770888676638_95hxyh",
+      "timestamp": 1770888676638,
+      "type": "BUY",
+      "symbol": "CRIZAC",
+      "companyName": "Crizac Limited",
+      "quantity": 1,
+      "price": 241.5,
+      "amount": 241.5
+    },
+    {
+      "id": "1770888698212_yt9k8b",
+      "timestamp": 1770888698212,
+      "type": "SELL",
+      "symbol": "HBLENGINE",
+      "companyName": "HBL Engineering Limited",
+      "quantity": 1,
+      "price": 771.9,
+      "amount": 771.9,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888701177_mu0gdi",
+      "timestamp": 1770888701177,
+      "type": "SELL",
+      "symbol": "OFSS",
+      "companyName": "Oracle Financial Services Software Limited",
+      "quantity": 1,
+      "price": 7214.5,
+      "amount": 7214.5,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888701834_ty5jgv",
+      "timestamp": 1770888701834,
+      "type": "SELL",
+      "symbol": "CHAMBLFERT",
+      "companyName": "Chambal Fertilizers & Chemicals Limited",
+      "quantity": 1,
+      "price": 469,
+      "amount": 469,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888702380_gdnkbe",
+      "timestamp": 1770888702380,
+      "type": "SELL",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888703083_m34wbk",
+      "timestamp": 1770888703083,
+      "type": "SELL",
+      "symbol": "CRIZAC",
+      "companyName": "Crizac Limited",
+      "quantity": 1,
+      "price": 241.5,
+      "amount": 241.5,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888703603_athiga",
+      "timestamp": 1770888703603,
+      "type": "SELL",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888704122_tfwxph",
+      "timestamp": 1770888704122,
+      "type": "SELL",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888704398_c3et0f",
+      "timestamp": 1770888704398,
+      "type": "SELL",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888704608_jdxi72",
+      "timestamp": 1770888704608,
+      "type": "SELL",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888704766_f1dp3c",
+      "timestamp": 1770888704766,
+      "type": "SELL",
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "quantity": 1,
+      "price": 1747,
+      "amount": 1747,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770888726812_yd40qm",
+      "timestamp": 1770888726812,
+      "type": "BUY",
+      "symbol": "CRIZAC",
+      "companyName": "Crizac Limited",
+      "quantity": 1,
+      "price": 241.5,
+      "amount": 241.5
+    },
+    {
+      "id": "1770891004780_jlj4tv",
+      "timestamp": 1770891004780,
+      "type": "BUY",
+      "symbol": "BSE",
+      "companyName": "BSE Limited",
+      "quantity": 1,
+      "price": 3170.8,
+      "amount": 3170.8
+    },
+    {
+      "id": "1770891052758_k1oiu5",
+      "timestamp": 1770891052758,
+      "type": "BUY",
+      "symbol": "ITC",
+      "companyName": "ITC Limited",
+      "quantity": 1,
+      "price": 318.1,
+      "amount": 318.1
+    },
+    {
+      "id": "1770891398933_v0oq29",
+      "timestamp": 1770891398933,
+      "type": "SELL",
+      "symbol": "BSE",
+      "companyName": "BSE Limited",
+      "quantity": 1,
+      "price": 3170.8,
+      "amount": 3170.8,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770891715333_kwnjsi",
+      "timestamp": 1770891715333,
+      "type": "BUY",
+      "symbol": "AUSOMENT",
+      "companyName": "Ausom Enterprise Limited",
+      "quantity": 1,
+      "price": 109,
+      "amount": 109
+    },
+    {
+      "id": "1770912735983_wv4e7r",
+      "timestamp": 1770912735983,
+      "type": "BUY",
+      "symbol": "TANLA",
+      "companyName": "Tanla Platforms Limited",
+      "quantity": 10,
+      "price": 480.8,
+      "amount": 4808
+    },
+    {
+      "id": "1770912979941_w4qqaz",
+      "timestamp": 1770912979941,
+      "type": "BUY",
+      "symbol": "SHARDAMOTR",
+      "companyName": "Sharda Motor Industries Limited",
+      "quantity": 3,
+      "price": 950.1,
+      "amount": 2850.3
+    },
+    {
+      "id": "1770965910487_vabffl",
+      "timestamp": 1770965910487,
+      "type": "SELL",
+      "symbol": "TANLA",
+      "companyName": "Tanla Platforms Limited",
+      "quantity": 1,
+      "price": 480.8,
+      "amount": 480.8,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1770965916375_wlf7co",
+      "timestamp": 1770965916375,
+      "type": "SELL",
+      "symbol": "TANLA",
+      "companyName": "Tanla Platforms Limited",
+      "quantity": 9,
+      "price": 480.8,
+      "amount": 4327.2,
+      "realizedPnl": 0
+    },
+    {
+      "id": "1771312551569_wze36a",
+      "timestamp": 1771312551569,
+      "type": "BUY",
+      "symbol": "NATCOPHARM",
+      "companyName": "Natco Pharma Limited",
+      "quantity": 3,
+      "price": 878,
+      "amount": 2634
+    },
+    {
+      "id": "1771312571830_fzn8iz",
+      "timestamp": 1771312571830,
+      "type": "BUY",
+      "symbol": "RELIANCE",
+      "companyName": "Reliance Industries Limited",
+      "quantity": 10,
+      "price": 1434.1,
+      "amount": 14341
+    },
+    {
+      "id": "1771312609881_doe2xr",
+      "timestamp": 1771312609881,
+      "type": "BUY",
+      "symbol": "HBLENGINE",
+      "companyName": "HBL Engineering Limited",
+      "quantity": 5,
+      "price": 737.4,
+      "amount": 3687
+    },
+    {
+      "id": "1773727853327_sq1dtk",
+      "timestamp": 1773727853327,
+      "type": "DEPOSIT",
+      "amount": 10000
+    },
+    {
+      "id": "1773727854769_0cjc88",
+      "timestamp": 1773727854769,
+      "type": "BUY",
+      "symbol": "SHARDAMOTR",
+      "companyName": "Sharda Motor Industries Limited",
+      "quantity": 10,
+      "price": 762.95,
+      "amount": 7629.5
+    }
+  ],
+  "updatedAt": 1773727864550
+}

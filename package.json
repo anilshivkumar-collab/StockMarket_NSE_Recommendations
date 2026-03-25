@@ -1,0 +1,20 @@
+{
+  "name": "nse-stock-prices-dashboard",
+  "version": "1.0.0",
+  "description": "Website to view NSE stock prices",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "export:daily": "node export_nse_daily.js",
+    "scrape:fundamentals": "node scrape_nse_fundamentals_news.js",
+    "train:lstm": "node train_lstm_advanced_recommendations.js --mode full --output-dir ."
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "axios": "^1.8.2",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "yahoo-finance2": "^3.13.0"
+  }
+}

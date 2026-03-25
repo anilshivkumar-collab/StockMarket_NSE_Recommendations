@@ -1,0 +1,89 @@
+{
+  "generated_utc": "2026-03-17T06:05:01.364794+00:00",
+  "input_file": "C:\\Anil\\Dev\\Stock_Project\\NSE_Fundamentals_News_2026-03-16.xlsx",
+  "rows_used": 2442,
+  "features_numeric": [
+    "LastPrice",
+    "FiftyTwoWeekHigh",
+    "FiftyTwoWeekLow",
+    "DividendYieldPercent",
+    "PERatio",
+    "EPS",
+    "DebtToEquity",
+    "ROEPercent",
+    "NetProfitPAT",
+    "MarketCap",
+    "PriceToBook",
+    "BookValue",
+    "ProfitMarginPercent",
+    "RevenueGrowthPercent",
+    "EarningsGrowthPercent",
+    "CurrentRatio",
+    "QuickRatio",
+    "NewsItemsFetched",
+    "NewsSentimentScore",
+    "NewsUniquePublishers",
+    "PriceTo52WHighRatio",
+    "PriceTo52WLowRatio",
+    "UpsideTo52WHighPct",
+    "RangePositionPct",
+    "PATLog"
+  ],
+  "features_categorical": [
+    "Sector",
+    "Industry"
+  ],
+  "positive_quantile": 0.65,
+  "investment_score_threshold": 0.5790493273445921,
+  "class_counts": {
+    "good_buy": 855,
+    "not_buy": 1587
+  },
+  "selected_probability_threshold": 0.34850218892097473,
+  "search_iterations": 24,
+  "cv_folds": 4,
+  "metrics": {
+    "accuracy": 0.950920245398773,
+    "precision": 0.8848167539267016,
+    "recall": 0.9883040935672515,
+    "f1": 0.9337016574585635,
+    "roc_auc": 0.997480598771562,
+    "average_precision": 0.99567770233797,
+    "confusion_matrix": [
+      [
+        296,
+        22
+      ],
+      [
+        2,
+        169
+      ]
+    ],
+    "selected_threshold": 0.34850218892097473,
+    "validation_threshold_stats": {
+      "precision": 0.9115646258503401,
+      "recall": 0.9781021897810219,
+      "f1": 0.943661971830986
+    },
+    "cv_best_score": 0.9933708357280513,
+    "cv_best_params": {
+      "model__subsample": 0.7,
+      "model__reg_lambda": 4.0,
+      "model__reg_alpha": 0.6,
+      "model__n_estimators": 500,
+      "model__min_child_weight": 4,
+      "model__max_depth": 6,
+      "model__learning_rate": 0.05,
+      "model__gamma": 0.2,
+      "model__colsample_bytree": 0.75
+    },
+    "validation_rows": 391,
+    "test_rows": 489
+  },
+  "output_files": {
+    "model": "C:\\Anil\\Dev\\Stock_Project\\xgboost_good_buy_model.joblib",
+    "predictions_csv": "C:\\Anil\\Dev\\Stock_Project\\xgboost_good_buy_predictions_20260317_060500.csv",
+    "predictions_excel": "C:\\Anil\\Dev\\Stock_Project\\xgboost_good_buy_predictions_20260317_060500.xlsx",
+    "report": "C:\\Anil\\Dev\\Stock_Project\\xgboost_training_report.txt"
+  }
+}

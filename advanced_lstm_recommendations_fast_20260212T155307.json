@@ -1,0 +1,6889 @@
+{
+  "generatedAt": 1770911587751,
+  "modelMode": "fast",
+  "sourceFile": "xgboost_good_buy_predictions_20260212_155229.csv",
+  "lookback": 20,
+  "epochs": 20,
+  "buyThreshold": 0.65,
+  "thresholdSelection": {
+    "threshold": 0.65,
+    "precision": 1,
+    "recall": 0.9815,
+    "f1": 0.9907
+  },
+  "trainSamples": 426,
+  "validationSamples": 108,
+  "supervisedSamples": 534,
+  "totalAnalyzed": 763,
+  "buyCount": 336,
+  "sellCount": 427,
+  "recommendations": [
+    {
+      "symbol": "SHARDAMOTR",
+      "companyName": "Sharda Motor Industries Limited",
+      "lastPrice": 952.2,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HBLENGINE",
+      "companyName": "HBL Engineering Limited",
+      "lastPrice": 776.95,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WELCORP",
+      "companyName": "Welspun Corp Limited",
+      "lastPrice": 831.15,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "COALINDIA",
+      "companyName": "Coal India Limited",
+      "lastPrice": 419.15,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TCS",
+      "companyName": "Tata Consultancy Services Limited",
+      "lastPrice": 2750.1,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DEVIT",
+      "companyName": "Dev Information Technology Limited",
+      "lastPrice": 29.3,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INFY",
+      "companyName": "Infosys Limited",
+      "lastPrice": 1386,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GENUSPOWER",
+      "companyName": "Genus Power Infrastructures Limited",
+      "lastPrice": 279.3,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHAKTIPUMP",
+      "companyName": "Shakti Pumps (India) Limited",
+      "lastPrice": 655.45,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDIANHUME",
+      "companyName": "Indian Hume Pipe Company Limited",
+      "lastPrice": 396.85,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MPSLTD",
+      "companyName": "MPS Limited",
+      "lastPrice": 1539.1,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HINDZINC",
+      "companyName": "Hindustan Zinc Limited",
+      "lastPrice": 623.7,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NATCOPHARM",
+      "companyName": "Natco Pharma Limited",
+      "lastPrice": 839.85,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUPREMEINF",
+      "companyName": "Supreme Infrastructure India Limited",
+      "lastPrice": 82.5,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MAWANASUG",
+      "companyName": "Mawana Sugars Limited",
+      "lastPrice": 81.23,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "companyName": "Muthoot Finance Limited",
+      "lastPrice": 4066.9,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AKZOINDIA",
+      "companyName": "Akzo Nobel India Limited",
+      "lastPrice": 3000.3,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TEMBO",
+      "companyName": "Tembo Global Industries Limited",
+      "lastPrice": 557.55,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CHENNPETRO",
+      "companyName": "Chennai Petroleum Corporation Limited",
+      "lastPrice": 897.6,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ASHAPURMIN",
+      "companyName": "Ashapura Minechem Limited",
+      "lastPrice": 575.2,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MSTCLTD",
+      "companyName": "Mstc Limited",
+      "lastPrice": 486.8,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BBTC",
+      "companyName": "The Bombay Burmah Trading Corporation Limited",
+      "lastPrice": 1813,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BPCL",
+      "companyName": "Bharat Petroleum Corporation Limited",
+      "lastPrice": 377.7,
+      "lstmBuyProbability": 0.9998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TANLA",
+      "companyName": "Tanla Platforms Limited",
+      "lastPrice": 480.6,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WAAREEINDO",
+      "companyName": "Indosolar Limited",
+      "lastPrice": 432.7,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VEEDOL",
+      "companyName": "Veedol Corporation Limited",
+      "lastPrice": 1459.4,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "companyName": "Hero MotoCorp Limited",
+      "lastPrice": 5733,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHRIPISTON",
+      "companyName": "Shriram Pistons & Rings Limited",
+      "lastPrice": 3156,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PFIZER",
+      "companyName": "Pfizer Limited",
+      "lastPrice": 5121.4,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ICICIAMC",
+      "companyName": "ICICI Prudential Asset Management Company Limited",
+      "lastPrice": 3108.5,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ECLERX",
+      "companyName": "eClerx Services Limited",
+      "lastPrice": 3728.6,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TRANSRAILL",
+      "companyName": "Transrail Lighting Limited",
+      "lastPrice": 545.4,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DLINKINDIA",
+      "companyName": "D-Link (India) Limited",
+      "lastPrice": 406.35,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ABSLAMC",
+      "companyName": "Aditya Birla Sun Life AMC Limited",
+      "lastPrice": 871.4,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CONTROLPR",
+      "companyName": "Control Print Limited",
+      "lastPrice": 623.3,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SANOFICONR",
+      "companyName": "Sanofi Consumer Healthcare India Limited",
+      "lastPrice": 4221.5,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "COROMANDEL",
+      "companyName": "Coromandel International Limited",
+      "lastPrice": 2270.2,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HYUNDAI",
+      "companyName": "Hyundai Motor India Limited",
+      "lastPrice": 2177.5,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NEWGEN",
+      "companyName": "Newgen Software Technologies Limited",
+      "lastPrice": 507.75,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDOTECH",
+      "companyName": "Indo Tech Transformers Limited",
+      "lastPrice": 1383.3,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DHANUKA",
+      "companyName": "Dhanuka Agritech Limited",
+      "lastPrice": 1128,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SANOFI",
+      "companyName": "Sanofi India Limited",
+      "lastPrice": 4009.8,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PREMIERENE",
+      "companyName": "Premier Energies Limited",
+      "lastPrice": 771.45,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GANESHHOU",
+      "companyName": "GANESH HOUSING LIMITED",
+      "lastPrice": 713.35,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ZUARI",
+      "companyName": "Zuari Agro Chemicals Limited",
+      "lastPrice": 241.2,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WAAREEENER",
+      "companyName": "Waaree Energies Limited",
+      "lastPrice": 3171.2,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KIRIINDUS",
+      "companyName": "Kiri Industries Limited",
+      "lastPrice": 467.4,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ASHOKA",
+      "companyName": "Ashoka Buildcon Limited",
+      "lastPrice": 158.2,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SOLEX",
+      "companyName": "Solex Energy Limited",
+      "lastPrice": 1011.6,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DSSL",
+      "companyName": "Dynacons Systems & Solutions Limited",
+      "lastPrice": 947.9,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ACCELYA",
+      "companyName": "Accelya Solutions India Limited",
+      "lastPrice": 1208.6,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IRB",
+      "companyName": "IRB Infrastructure Developers Limited",
+      "lastPrice": 44.46,
+      "lstmBuyProbability": 0.9997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CHAMBLFERT",
+      "companyName": "Chambal Fertilizers & Chemicals Limited",
+      "lastPrice": 460,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CIGNITITEC",
+      "companyName": "Cigniti Technologies Limited",
+      "lastPrice": 1390.3,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JSLL",
+      "companyName": "Jeena Sikho Lifecare Limited",
+      "lastPrice": 726.55,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ELECON",
+      "companyName": "Elecon Engineering Company Limited",
+      "lastPrice": 444.7,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CASTROLIND",
+      "companyName": "Castrol India Limited",
+      "lastPrice": 186.71,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GLAXO",
+      "companyName": "GlaxoSmithKline Pharmaceuticals Limited",
+      "lastPrice": 2668.5,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ABBOTINDIA",
+      "companyName": "Abbott India Limited",
+      "lastPrice": 26660,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SIGMAADV",
+      "companyName": "SIGMA ADVANCED SYSTEMS LIMITED",
+      "lastPrice": 194.68,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DDEVPLSTIK",
+      "companyName": "Ddev Plastiks Industries Limited",
+      "lastPrice": 287.55,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WAAREERTL",
+      "companyName": "Waaree Renewable Technologies Limited",
+      "lastPrice": 907.35,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RECLTD",
+      "companyName": "REC Limited",
+      "lastPrice": 350.7,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ARROWGREEN",
+      "companyName": "Arrow Greentech Limited",
+      "lastPrice": 443.6,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ADANIENT",
+      "companyName": "Adani Enterprises Limited",
+      "lastPrice": 2211.8,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DCM",
+      "companyName": "DCM  Limited",
+      "lastPrice": 86.66,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ALLDIGI",
+      "companyName": "Alldigi Tech Limited",
+      "lastPrice": 842.05,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TVSHLTD",
+      "companyName": "TVS Holdings Limited",
+      "lastPrice": 15558,
+      "lstmBuyProbability": 0.9996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDIAMART",
+      "companyName": "Indiamart Intermesh Limited",
+      "lastPrice": 2200.2,
+      "lstmBuyProbability": 0.9995,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INFOBEAN",
+      "companyName": "InfoBeans Technologies Limited",
+      "lastPrice": 895.55,
+      "lstmBuyProbability": 0.9995,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HCLTECH",
+      "companyName": "HCL Technologies Limited",
+      "lastPrice": 1476.1,
+      "lstmBuyProbability": 0.9995,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "COLPAL",
+      "companyName": "Colgate Palmolive (India) Limited",
+      "lastPrice": 2138.9,
+      "lstmBuyProbability": 0.9995,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "companyName": "Bajaj Auto Limited",
+      "lastPrice": 9840,
+      "lstmBuyProbability": 0.9995,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MONARCH",
+      "companyName": "Monarch Networth Capital Limited",
+      "lastPrice": 300.6,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SWARAJENG",
+      "companyName": "Swaraj Engines Limited",
+      "lastPrice": 3674,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ITC",
+      "companyName": "ITC Limited",
+      "lastPrice": 317.45,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "companyName": "Eicher Motors Limited",
+      "lastPrice": 7943,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PERSISTENT",
+      "companyName": "Persistent Systems Limited",
+      "lastPrice": 5452,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NATIONALUM",
+      "companyName": "National Aluminium Company Limited",
+      "lastPrice": 369.7,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ALKEM",
+      "companyName": "Alkem Laboratories Limited",
+      "lastPrice": 5870.5,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CCCL",
+      "companyName": "Consolidated Construction Consortium Limited",
+      "lastPrice": 17.43,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BLUEJET",
+      "companyName": "Blue Jet Healthcare Limited",
+      "lastPrice": 441.4,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "companyName": "Anand Rathi Wealth Limited",
+      "lastPrice": 2986.7,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JUBLCPL",
+      "companyName": "Jubilant Agri and Consumer Products Limited",
+      "lastPrice": 1875.8,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MANORAMA",
+      "companyName": "Manorama Industries Limited",
+      "lastPrice": 1431.7,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DPABHUSHAN",
+      "companyName": "D. P. Abhushan Limited",
+      "lastPrice": 1248.6,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HINDPETRO",
+      "companyName": "Hindustan Petroleum Corporation Limited",
+      "lastPrice": 452.35,
+      "lstmBuyProbability": 0.9994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "companyName": "Godfrey Phillips India Limited",
+      "lastPrice": 2124.7,
+      "lstmBuyProbability": 0.9993,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TCI",
+      "companyName": "Transport Corporation of India Limited",
+      "lastPrice": 1073.8,
+      "lstmBuyProbability": 0.9993,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GRSE",
+      "companyName": "Garden Reach Shipbuilders & Engineers Limited",
+      "lastPrice": 2496.2,
+      "lstmBuyProbability": 0.9993,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SIGMA",
+      "companyName": "Sigma Solve Limited",
+      "lastPrice": 48.05,
+      "lstmBuyProbability": 0.9993,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDSWFTLAB",
+      "companyName": "Ind-Swift Laboratories Limited",
+      "lastPrice": 135.61,
+      "lstmBuyProbability": 0.9992,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INOXINDIA",
+      "companyName": "INOX India Limited",
+      "lastPrice": 1147.1,
+      "lstmBuyProbability": 0.9992,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NAM-INDIA",
+      "companyName": "Nippon Life India Asset Management Limited",
+      "lastPrice": 965.45,
+      "lstmBuyProbability": 0.9992,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "POLYCAB",
+      "companyName": "Polycab India Limited",
+      "lastPrice": 7768,
+      "lstmBuyProbability": 0.9992,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SOLARINDS",
+      "companyName": "Solar Industries India Limited",
+      "lastPrice": 13391,
+      "lstmBuyProbability": 0.9992,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GULFOILLUB",
+      "companyName": "Gulf Oil Lubricants India Limited",
+      "lastPrice": 1158.1,
+      "lstmBuyProbability": 0.9992,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "companyName": "Adani Ports and Special Economic Zone Limited",
+      "lastPrice": 1543.7,
+      "lstmBuyProbability": 0.9992,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TIPSMUSIC",
+      "companyName": "Tips Music Limited",
+      "lastPrice": 565.65,
+      "lstmBuyProbability": 0.9991,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "OFSS",
+      "companyName": "Oracle Financial Services Software Limited",
+      "lastPrice": 6764,
+      "lstmBuyProbability": 0.9991,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PGHL",
+      "companyName": "Procter & Gamble Health Limited",
+      "lastPrice": 5172.5,
+      "lstmBuyProbability": 0.9991,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PAGEIND",
+      "companyName": "Page Industries Limited",
+      "lastPrice": 33850,
+      "lstmBuyProbability": 0.9991,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HEXT",
+      "companyName": "Hexaware Technologies Limited",
+      "lastPrice": 542.95,
+      "lstmBuyProbability": 0.999,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IEX",
+      "companyName": "Indian Energy Exchange Limited",
+      "lastPrice": 125.91,
+      "lstmBuyProbability": 0.999,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EMAMILTD",
+      "companyName": "Emami Limited",
+      "lastPrice": 495.35,
+      "lstmBuyProbability": 0.9989,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GVT&D",
+      "companyName": "GE Vernova T&D India Limited",
+      "lastPrice": 3622.5,
+      "lstmBuyProbability": 0.9989,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NINSYS",
+      "companyName": "NINtec Systems Limited",
+      "lastPrice": 345.8,
+      "lstmBuyProbability": 0.9989,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DAMCAPITAL",
+      "companyName": "Dam Capital Advisors Limited",
+      "lastPrice": 165.04,
+      "lstmBuyProbability": 0.9989,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ALIVUS",
+      "companyName": "Alivus Life Sciences Limited",
+      "lastPrice": 922.65,
+      "lstmBuyProbability": 0.9988,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PFC",
+      "companyName": "Power Finance Corporation Limited",
+      "lastPrice": 410.55,
+      "lstmBuyProbability": 0.9988,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "companyName": "Ajanta Pharma Limited",
+      "lastPrice": 2890,
+      "lstmBuyProbability": 0.9988,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RPGLIFE",
+      "companyName": "RPG Life Sciences Limited",
+      "lastPrice": 2004.9,
+      "lstmBuyProbability": 0.9988,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SKMEGGPROD",
+      "companyName": "SKM Egg Products Export (India) Limited",
+      "lastPrice": 180.23,
+      "lstmBuyProbability": 0.9988,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MAYURUNIQ",
+      "companyName": "Mayur Uniquoters Ltd",
+      "lastPrice": 564.4,
+      "lstmBuyProbability": 0.9987,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IRCTC",
+      "companyName": "Indian Railway Catering And Tourism Corporation Limited",
+      "lastPrice": 622.05,
+      "lstmBuyProbability": 0.9987,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SJS",
+      "companyName": "S.J.S. Enterprises Limited",
+      "lastPrice": 1903.5,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RELINFRA",
+      "companyName": "Reliance Infrastructure Limited",
+      "lastPrice": 109.58,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ESABINDIA",
+      "companyName": "Esab India Limited",
+      "lastPrice": 5593.5,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CAMS",
+      "companyName": "Computer Age Management Services Limited",
+      "lastPrice": 730.4,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ACE",
+      "companyName": "Action Construction Equipment Limited",
+      "lastPrice": 904.7,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IGIL",
+      "companyName": "International Gemmological Institute (India) Limited",
+      "lastPrice": 329.35,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NUVAMA",
+      "companyName": "Nuvama Wealth Management Limited",
+      "lastPrice": 1310.5,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GMRP&UI",
+      "companyName": "GMR Power and Urban Infra Limited",
+      "lastPrice": 103.87,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SMLMAH",
+      "companyName": "SML Mahindra Limited",
+      "lastPrice": 4861.3,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INSPIRISYS",
+      "companyName": "Inspirisys Solutions Limited",
+      "lastPrice": 96.44,
+      "lstmBuyProbability": 0.9986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PRUDENT",
+      "companyName": "Prudent Corporate Advisory Services Limited",
+      "lastPrice": 2664.8,
+      "lstmBuyProbability": 0.9985,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDRAMEDCO",
+      "companyName": "Indraprastha Medical Corporation Limited",
+      "lastPrice": 431.65,
+      "lstmBuyProbability": 0.9984,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NMDC",
+      "companyName": "NMDC Limited",
+      "lastPrice": 84.74,
+      "lstmBuyProbability": 0.9984,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INGERRAND",
+      "companyName": "Ingersoll Rand (India) Limited",
+      "lastPrice": 3539.7,
+      "lstmBuyProbability": 0.9984,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UMIYA-MRO",
+      "companyName": "UMIYA BUILDCON LIMITED",
+      "lastPrice": 89.69,
+      "lstmBuyProbability": 0.9984,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GPPL",
+      "companyName": "Gujarat Pipavav Port Limited",
+      "lastPrice": 176.02,
+      "lstmBuyProbability": 0.9983,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FORCEMOT",
+      "companyName": "FORCE MOTORS LTD",
+      "lastPrice": 23840,
+      "lstmBuyProbability": 0.9983,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MHLXMIRU",
+      "companyName": "Mahalaxmi Rubtech Limited",
+      "lastPrice": 192.93,
+      "lstmBuyProbability": 0.9983,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GANDHITUBE",
+      "companyName": "Gandhi Special Tubes Limited",
+      "lastPrice": 819.9,
+      "lstmBuyProbability": 0.9982,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BLS",
+      "companyName": "BLS International Services Limited",
+      "lastPrice": 280.45,
+      "lstmBuyProbability": 0.9982,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TAJGVK",
+      "companyName": "Taj GVK Hotels & Resorts Limited",
+      "lastPrice": 359.6,
+      "lstmBuyProbability": 0.9982,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CRAMC",
+      "companyName": "Canara Robeco Asset Management Company Limited",
+      "lastPrice": 260.05,
+      "lstmBuyProbability": 0.9981,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WEBELSOLAR",
+      "companyName": "Websol Energy System Limited",
+      "lastPrice": 70.27,
+      "lstmBuyProbability": 0.9981,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "companyName": "Torrent Pharmaceuticals Limited",
+      "lastPrice": 4077.2,
+      "lstmBuyProbability": 0.9981,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VEDL",
+      "companyName": "Vedanta Limited",
+      "lastPrice": 702.75,
+      "lstmBuyProbability": 0.9981,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INTLCONV",
+      "companyName": "International Conveyors Limited",
+      "lastPrice": 80.31,
+      "lstmBuyProbability": 0.998,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INTERARCH",
+      "companyName": "Interarch Building Solutions Limited",
+      "lastPrice": 1973.9,
+      "lstmBuyProbability": 0.998,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CRIZAC",
+      "companyName": "Crizac Limited",
+      "lastPrice": 240.35,
+      "lstmBuyProbability": 0.9979,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KFINTECH",
+      "companyName": "Kfin Technologies Limited",
+      "lastPrice": 985,
+      "lstmBuyProbability": 0.9979,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GKENERGY",
+      "companyName": "GK Energy Limited",
+      "lastPrice": 116.82,
+      "lstmBuyProbability": 0.9979,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CRISIL",
+      "companyName": "CRISIL Limited",
+      "lastPrice": 4665.2,
+      "lstmBuyProbability": 0.9978,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "companyName": "Nestle India Limited",
+      "lastPrice": 1305.5,
+      "lstmBuyProbability": 0.9978,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ICRA",
+      "companyName": "ICRA Limited",
+      "lastPrice": 5949.5,
+      "lstmBuyProbability": 0.9977,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUZLON",
+      "companyName": "Suzlon Energy Limited",
+      "lastPrice": 46.81,
+      "lstmBuyProbability": 0.9977,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CHOLAHLDNG",
+      "companyName": "Cholamandalam Financial Holdings Limited",
+      "lastPrice": 1758.9,
+      "lstmBuyProbability": 0.9977,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ECOSMOBLTY",
+      "companyName": "Ecos (India) Mobility & Hospitality Limited",
+      "lastPrice": 185.19,
+      "lstmBuyProbability": 0.9977,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EMMVEE",
+      "companyName": "Emmvee Photovoltaic Power Limited",
+      "lastPrice": 207.26,
+      "lstmBuyProbability": 0.9977,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WANBURY",
+      "companyName": "Wanbury Limited",
+      "lastPrice": 267.21,
+      "lstmBuyProbability": 0.9976,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BLACKBUCK",
+      "companyName": "BLACKBUCK LIMITED",
+      "lastPrice": 636,
+      "lstmBuyProbability": 0.9975,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BAYERCROP",
+      "companyName": "Bayer Cropscience Limited",
+      "lastPrice": 4832.9,
+      "lstmBuyProbability": 0.9975,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MARICO",
+      "companyName": "Marico Limited",
+      "lastPrice": 770.65,
+      "lstmBuyProbability": 0.9975,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TRITURBINE",
+      "companyName": "Triveni Turbine Limited",
+      "lastPrice": 488.9,
+      "lstmBuyProbability": 0.9974,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TATACOMM",
+      "companyName": "Tata Communications Limited",
+      "lastPrice": 1705.3,
+      "lstmBuyProbability": 0.9974,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHREERAMA",
+      "companyName": "Shree Rama Multi-Tech Limited",
+      "lastPrice": 60.83,
+      "lstmBuyProbability": 0.9973,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JYOTICNC",
+      "companyName": "Jyoti CNC Automation Limited",
+      "lastPrice": 852.3,
+      "lstmBuyProbability": 0.9972,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IIFLCAPS",
+      "companyName": "IIFL Capital Services Limited",
+      "lastPrice": 324.15,
+      "lstmBuyProbability": 0.9972,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHARDACROP",
+      "companyName": "Sharda Cropchem Limited",
+      "lastPrice": 1252.6,
+      "lstmBuyProbability": 0.997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "companyName": "Engineers India Limited",
+      "lastPrice": 180.9,
+      "lstmBuyProbability": 0.997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SANDUMA",
+      "companyName": "Sandur Manganese & Iron Ores Limited",
+      "lastPrice": 208.76,
+      "lstmBuyProbability": 0.997,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Limited",
+      "lastPrice": 1736.8,
+      "lstmBuyProbability": 0.9969,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ESCORTS",
+      "companyName": "Escorts Kubota Limited",
+      "lastPrice": 3635.8,
+      "lstmBuyProbability": 0.9969,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "companyName": "Britannia Industries Limited",
+      "lastPrice": 6102,
+      "lstmBuyProbability": 0.9969,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "companyName": "Bharti Airtel Limited",
+      "lastPrice": 2014.5,
+      "lstmBuyProbability": 0.9968,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DYCL",
+      "companyName": "Dynamic Cables Limited",
+      "lastPrice": 303.4,
+      "lstmBuyProbability": 0.9966,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SONATSOFTW",
+      "companyName": "Sonata Software Limited",
+      "lastPrice": 288.65,
+      "lstmBuyProbability": 0.9966,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RADHIKAJWE",
+      "companyName": "Radhika Jeweltech Limited",
+      "lastPrice": 71.79,
+      "lstmBuyProbability": 0.9965,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DENTA",
+      "companyName": "Denta Water and Infra Solutions Limited",
+      "lastPrice": 303.4,
+      "lstmBuyProbability": 0.9964,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PRIVISCL",
+      "companyName": "Privi Speciality Chemicals Limited",
+      "lastPrice": 2799.6,
+      "lstmBuyProbability": 0.9963,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "3MINDIA",
+      "companyName": "3M India Limited",
+      "lastPrice": 37515,
+      "lstmBuyProbability": 0.9963,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VOLTAMP",
+      "companyName": "Voltamp Transformers Limited",
+      "lastPrice": 8164.5,
+      "lstmBuyProbability": 0.996,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DRCSYSTEMS",
+      "companyName": "DRC Systems India Limited",
+      "lastPrice": 16.66,
+      "lstmBuyProbability": 0.9959,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "companyName": "Karur Vysya Bank Limited",
+      "lastPrice": 318.85,
+      "lstmBuyProbability": 0.9957,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TITAN",
+      "companyName": "Titan Company Limited",
+      "lastPrice": 4275.8,
+      "lstmBuyProbability": 0.9954,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GILLETTE",
+      "companyName": "Gillette India Limited",
+      "lastPrice": 8673,
+      "lstmBuyProbability": 0.9951,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KHAICHEM",
+      "companyName": "Khaitan Chemicals & Fertilizers Limited",
+      "lastPrice": 62.37,
+      "lstmBuyProbability": 0.9951,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SAATVIKGL",
+      "companyName": "Saatvik Green Energy Limited",
+      "lastPrice": 413.45,
+      "lstmBuyProbability": 0.995,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHAILY",
+      "companyName": "Shaily Engineering Plastics Limited",
+      "lastPrice": 2163.8,
+      "lstmBuyProbability": 0.9949,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HAL",
+      "companyName": "Hindustan Aeronautics Limited",
+      "lastPrice": 4158.9,
+      "lstmBuyProbability": 0.9948,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KERNEX",
+      "companyName": "Kernex Microsystems (India) Limited",
+      "lastPrice": 1188.5,
+      "lstmBuyProbability": 0.9948,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RAJOOENG",
+      "companyName": "Rajoo Engineers Limited",
+      "lastPrice": 65.84,
+      "lstmBuyProbability": 0.9945,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MODISONLTD",
+      "companyName": "MODISON LIMITED",
+      "lastPrice": 147.31,
+      "lstmBuyProbability": 0.9943,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IKS",
+      "companyName": "Inventurus Knowledge Solutions Limited",
+      "lastPrice": 1659.4,
+      "lstmBuyProbability": 0.9942,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JYOTHYLAB",
+      "companyName": "Jyothy Labs Limited",
+      "lastPrice": 248.32,
+      "lstmBuyProbability": 0.994,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FIEMIND",
+      "companyName": "Fiem Industries Limited",
+      "lastPrice": 2399.2,
+      "lstmBuyProbability": 0.9939,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TARIL",
+      "companyName": "Transformers And Rectifiers (India) Limited",
+      "lastPrice": 280.71,
+      "lstmBuyProbability": 0.9936,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SAKSOFT",
+      "companyName": "Saksoft Limited",
+      "lastPrice": 167.18,
+      "lstmBuyProbability": 0.9936,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UTLSOLAR",
+      "companyName": "Fujiyama Power Systems Limited",
+      "lastPrice": 210.69,
+      "lstmBuyProbability": 0.9935,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SRM",
+      "companyName": "SRM Contractors Limited",
+      "lastPrice": 412.35,
+      "lstmBuyProbability": 0.9933,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "companyName": "TVS Motor Company Limited",
+      "lastPrice": 3881.2,
+      "lstmBuyProbability": 0.9933,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INNOVANA",
+      "companyName": "Innovana Thinklabs Limited",
+      "lastPrice": 402.9,
+      "lstmBuyProbability": 0.9932,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MAZDOCK",
+      "companyName": "Mazagon Dock Shipbuilders Limited",
+      "lastPrice": 2414.9,
+      "lstmBuyProbability": 0.993,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BSE",
+      "companyName": "BSE Limited",
+      "lastPrice": 3143.2,
+      "lstmBuyProbability": 0.9927,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SSDL",
+      "companyName": "Saraswati Saree Depot Limited",
+      "lastPrice": 76.35,
+      "lstmBuyProbability": 0.9927,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TICL",
+      "companyName": "Twamev Construction and Infrastructure Limited",
+      "lastPrice": 21.95,
+      "lstmBuyProbability": 0.9925,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PGHH",
+      "companyName": "Procter & Gamble Hygiene and Health Care Limited",
+      "lastPrice": 11683,
+      "lstmBuyProbability": 0.9922,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HIRECT",
+      "companyName": "Hind Rectifiers Limited",
+      "lastPrice": 1363.9,
+      "lstmBuyProbability": 0.9922,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NUCLEUS",
+      "companyName": "Nucleus Software Exports Limited",
+      "lastPrice": 860.25,
+      "lstmBuyProbability": 0.9921,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BHARTIHEXA",
+      "companyName": "Bharti Hexacom Limited",
+      "lastPrice": 1681.9,
+      "lstmBuyProbability": 0.9921,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HDFCAMC",
+      "companyName": "HDFC Asset Management Company Limited",
+      "lastPrice": 2835.7,
+      "lstmBuyProbability": 0.992,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ZENSARTECH",
+      "companyName": "Zensar Technologies Limited",
+      "lastPrice": 576.85,
+      "lstmBuyProbability": 0.9919,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NH",
+      "companyName": "Narayana Hrudayalaya Ltd.",
+      "lastPrice": 1864.9,
+      "lstmBuyProbability": 0.9919,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AJAXENGG",
+      "companyName": "Ajax Engineering Limited",
+      "lastPrice": 498.8,
+      "lstmBuyProbability": 0.9915,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TMCV",
+      "companyName": "Tata Motors Limited",
+      "lastPrice": 498.15,
+      "lstmBuyProbability": 0.9914,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BAJAJCON",
+      "companyName": "Bajaj Consumer Care Limited",
+      "lastPrice": 378.3,
+      "lstmBuyProbability": 0.9914,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SURANAT&P",
+      "companyName": "Surana Telecom and Power Limited",
+      "lastPrice": 19.03,
+      "lstmBuyProbability": 0.9911,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GMBREW",
+      "companyName": "GM Breweries Limited",
+      "lastPrice": 1041.45,
+      "lstmBuyProbability": 0.9905,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CARERATING",
+      "companyName": "CARE Ratings Limited",
+      "lastPrice": 1614.6,
+      "lstmBuyProbability": 0.9904,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHILCTECH",
+      "companyName": "Shilchar Technologies Limited",
+      "lastPrice": 3928.3,
+      "lstmBuyProbability": 0.9902,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NAVNETEDUL",
+      "companyName": "Navneet Education Limited",
+      "lastPrice": 156.29,
+      "lstmBuyProbability": 0.9901,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HEADSUP",
+      "companyName": "Heads UP Ventures Limited",
+      "lastPrice": 8.62,
+      "lstmBuyProbability": 0.9898,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UNIONBANK",
+      "companyName": "Union Bank of India",
+      "lastPrice": 181,
+      "lstmBuyProbability": 0.9891,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CARRARO",
+      "companyName": "Carraro India Limited",
+      "lastPrice": 573.65,
+      "lstmBuyProbability": 0.9888,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AUSOMENT",
+      "companyName": "Ausom Enterprise Limited",
+      "lastPrice": 110.54,
+      "lstmBuyProbability": 0.9885,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "THYROCARE",
+      "companyName": "Thyrocare Technologies Limited",
+      "lastPrice": 401.9,
+      "lstmBuyProbability": 0.9874,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TRENT",
+      "companyName": "Trent Limited",
+      "lastPrice": 4285.6,
+      "lstmBuyProbability": 0.9871,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ASTRAZEN",
+      "companyName": "AstraZeneca Pharma India Limited",
+      "lastPrice": 8824,
+      "lstmBuyProbability": 0.9869,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "APTUS",
+      "companyName": "Aptus Value Housing Finance India Limited",
+      "lastPrice": 252.05,
+      "lstmBuyProbability": 0.9867,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "OSWALPUMPS",
+      "companyName": "Oswal Pumps Limited",
+      "lastPrice": 350.85,
+      "lstmBuyProbability": 0.9858,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KHAITANLTD",
+      "companyName": "Khaitan (India) Limited",
+      "lastPrice": 99.45,
+      "lstmBuyProbability": 0.9854,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RRKABEL",
+      "companyName": "R R Kabel Limited",
+      "lastPrice": 1428.2,
+      "lstmBuyProbability": 0.9852,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "companyName": "Zydus Lifesciences Limited",
+      "lastPrice": 920.95,
+      "lstmBuyProbability": 0.9851,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDIANB",
+      "companyName": "Indian Bank",
+      "lastPrice": 880.7,
+      "lstmBuyProbability": 0.9849,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TMPV",
+      "companyName": "Tata Motors Passenger Vehicles Limited",
+      "lastPrice": 383.45,
+      "lstmBuyProbability": 0.9847,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CEMPRO",
+      "companyName": "Cemindia Projects Limited",
+      "lastPrice": 619.95,
+      "lstmBuyProbability": 0.9845,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CYBERTECH",
+      "companyName": "Cybertech Systems And Software Limited",
+      "lastPrice": 130.72,
+      "lstmBuyProbability": 0.9842,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AVANTIFEED",
+      "companyName": "Avanti Feeds Limited",
+      "lastPrice": 1414.75,
+      "lstmBuyProbability": 0.9841,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CDSL",
+      "companyName": "Central Depository Services (India) Limited",
+      "lastPrice": 1370.2,
+      "lstmBuyProbability": 0.9839,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MANYAVAR",
+      "companyName": "Vedant Fashions Limited",
+      "lastPrice": 479.5,
+      "lstmBuyProbability": 0.9837,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BANCOINDIA",
+      "companyName": "Banco Products (I) Limited",
+      "lastPrice": 690.9,
+      "lstmBuyProbability": 0.9826,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "3IINFOLTD",
+      "companyName": "3i Infotech Limited",
+      "lastPrice": 15.5,
+      "lstmBuyProbability": 0.982,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PREMIERPOL",
+      "companyName": "Premier Polyfilm Limited",
+      "lastPrice": 53.4,
+      "lstmBuyProbability": 0.9814,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RVHL",
+      "companyName": "Ravinder Heights Limited",
+      "lastPrice": 46.68,
+      "lstmBuyProbability": 0.981,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ASKAUTOLTD",
+      "companyName": "ASK Automotive Limited",
+      "lastPrice": 440.65,
+      "lstmBuyProbability": 0.9809,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KAMDHENU",
+      "companyName": "Kamdhenu Limited",
+      "lastPrice": 22.53,
+      "lstmBuyProbability": 0.9807,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BEL",
+      "companyName": "Bharat Electronics Limited",
+      "lastPrice": 443.9,
+      "lstmBuyProbability": 0.9805,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BFUTILITIE",
+      "companyName": "BF Utilities Limited",
+      "lastPrice": 535.35,
+      "lstmBuyProbability": 0.9781,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ABB",
+      "companyName": "ABB India Limited",
+      "lastPrice": 5788.5,
+      "lstmBuyProbability": 0.978,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "companyName": "APL Apollo Tubes Limited",
+      "lastPrice": 2272.9,
+      "lstmBuyProbability": 0.9769,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUDEEPPHRM",
+      "companyName": "Sudeep Pharma Limited",
+      "lastPrice": 672.2,
+      "lstmBuyProbability": 0.976,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MGL",
+      "companyName": "Mahanagar Gas Limited",
+      "lastPrice": 1153.2,
+      "lstmBuyProbability": 0.9753,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "companyName": "Bosch Limited",
+      "lastPrice": 36495,
+      "lstmBuyProbability": 0.9752,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PIDILITIND",
+      "companyName": "Pidilite Industries Limited",
+      "lastPrice": 1497.4,
+      "lstmBuyProbability": 0.9749,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NETWEB",
+      "companyName": "Netweb Technologies India Limited",
+      "lastPrice": 3201.9,
+      "lstmBuyProbability": 0.9748,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RSYSTEMS",
+      "companyName": "R Systems International Limited",
+      "lastPrice": 323.85,
+      "lstmBuyProbability": 0.9744,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GESHIP",
+      "companyName": "The Great Eastern Shipping Company Limited",
+      "lastPrice": 1340.3,
+      "lstmBuyProbability": 0.9737,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "APARINDS",
+      "companyName": "Apar Industries Limited",
+      "lastPrice": 9525.5,
+      "lstmBuyProbability": 0.9711,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "companyName": "TD Power Systems Limited",
+      "lastPrice": 846.5,
+      "lstmBuyProbability": 0.9698,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "companyName": "Indus Towers Limited",
+      "lastPrice": 474,
+      "lstmBuyProbability": 0.968,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ATLANTAELE",
+      "companyName": "Atlanta Electricals Limited",
+      "lastPrice": 897.15,
+      "lstmBuyProbability": 0.9677,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GOKULAGRO",
+      "companyName": "Gokul Agro Resources Limited",
+      "lastPrice": 167.29,
+      "lstmBuyProbability": 0.9667,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDGN",
+      "companyName": "Indegene Limited",
+      "lastPrice": 470.75,
+      "lstmBuyProbability": 0.9638,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ENRIN",
+      "companyName": "Siemens Energy India Limited",
+      "lastPrice": 2731.3,
+      "lstmBuyProbability": 0.9627,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PDMJEPAPER",
+      "companyName": "Pudumjee Paper Products Limited",
+      "lastPrice": 84.18,
+      "lstmBuyProbability": 0.9615,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CANBK",
+      "companyName": "Canara Bank",
+      "lastPrice": 144.81,
+      "lstmBuyProbability": 0.9612,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "REDINGTON",
+      "companyName": "Redington Limited",
+      "lastPrice": 265.25,
+      "lstmBuyProbability": 0.96,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EUROPRATIK",
+      "companyName": "Euro Pratik Sales Limited",
+      "lastPrice": 231.99,
+      "lstmBuyProbability": 0.9575,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "companyName": "Cummins India Limited",
+      "lastPrice": 4429.3,
+      "lstmBuyProbability": 0.9532,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ADVANIHOTR",
+      "companyName": "Advani Hotels & Resorts (India) Limited",
+      "lastPrice": 55.87,
+      "lstmBuyProbability": 0.9475,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ORIENTCEM",
+      "companyName": "Orient Cement Limited",
+      "lastPrice": 163.58,
+      "lstmBuyProbability": 0.9474,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SBCL",
+      "companyName": "Shivalik Bimetal Controls Limited",
+      "lastPrice": 522.9,
+      "lstmBuyProbability": 0.9469,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "companyName": "Cholamandalam Investment and Finance Company Limited",
+      "lastPrice": 1731.8,
+      "lstmBuyProbability": 0.9427,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IGL",
+      "companyName": "Indraprastha Gas Limited",
+      "lastPrice": 169.61,
+      "lstmBuyProbability": 0.9403,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MCX",
+      "companyName": "Multi Commodity Exchange of India Limited",
+      "lastPrice": 2441.9,
+      "lstmBuyProbability": 0.9402,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RPEL",
+      "companyName": "Raghav Productivity Enhancers Limited",
+      "lastPrice": 749.75,
+      "lstmBuyProbability": 0.9399,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CANFINHOME",
+      "companyName": "Can Fin Homes Limited",
+      "lastPrice": 888.4,
+      "lstmBuyProbability": 0.9364,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ITDC",
+      "companyName": "India Tourism Development Corporation Limited",
+      "lastPrice": 543.4,
+      "lstmBuyProbability": 0.9343,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PNGJL",
+      "companyName": "P N Gadgil Jewellers Limited",
+      "lastPrice": 571.5,
+      "lstmBuyProbability": 0.9336,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ANUP",
+      "companyName": "The Anup Engineering Limited",
+      "lastPrice": 2046.4,
+      "lstmBuyProbability": 0.9329,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "QPOWER",
+      "companyName": "Quality Power Electrical Equipments Limited",
+      "lastPrice": 800.6,
+      "lstmBuyProbability": 0.9326,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ACUTAAS",
+      "companyName": "Acutaas Chemicals Limited",
+      "lastPrice": 2093.4,
+      "lstmBuyProbability": 0.9304,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TBZ",
+      "companyName": "Tribhovandas Bhimji Zaveri Limited",
+      "lastPrice": 163.27,
+      "lstmBuyProbability": 0.9249,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BALUFORGE",
+      "companyName": "Balu Forge Industries Limited",
+      "lastPrice": 503,
+      "lstmBuyProbability": 0.9198,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GARUDA",
+      "companyName": "Garuda Construction and Engineering Limited",
+      "lastPrice": 205.79,
+      "lstmBuyProbability": 0.9116,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TI",
+      "companyName": "Tilaknagar Industries Limited",
+      "lastPrice": 450.15,
+      "lstmBuyProbability": 0.9087,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "companyName": "Apollo Hospitals Enterprise Limited",
+      "lastPrice": 7539,
+      "lstmBuyProbability": 0.903,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SKFINDIA",
+      "companyName": "SKF India Limited",
+      "lastPrice": 1717.8,
+      "lstmBuyProbability": 0.9029,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PRICOLLTD",
+      "companyName": "Pricol Limited",
+      "lastPrice": 620.35,
+      "lstmBuyProbability": 0.9025,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PGIL",
+      "companyName": "Pearl Global Industries Limited",
+      "lastPrice": 1589.9,
+      "lstmBuyProbability": 0.9001,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KESORAMIND",
+      "companyName": "Kesoram Industries Limited",
+      "lastPrice": 10.27,
+      "lstmBuyProbability": 0.8999,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UNITDSPR",
+      "companyName": "United Spirits Limited",
+      "lastPrice": 1417.4,
+      "lstmBuyProbability": 0.8986,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SCHAEFFLER",
+      "companyName": "Schaeffler India Limited",
+      "lastPrice": 3806,
+      "lstmBuyProbability": 0.8973,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "STEELCAS",
+      "companyName": "Steelcast Limited",
+      "lastPrice": 229.15,
+      "lstmBuyProbability": 0.8958,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CHALET",
+      "companyName": "Chalet Hotels Limited",
+      "lastPrice": 877.1,
+      "lstmBuyProbability": 0.8916,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "companyName": "Hindustan Copper Limited",
+      "lastPrice": 624.7,
+      "lstmBuyProbability": 0.8899,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ORIENTALTL",
+      "companyName": "Oriental Trimex Limited",
+      "lastPrice": 7.41,
+      "lstmBuyProbability": 0.8899,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ONWARDTEC",
+      "companyName": "Onward Technologies Limited",
+      "lastPrice": 308.1,
+      "lstmBuyProbability": 0.8893,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "J&KBANK",
+      "companyName": "The Jammu & Kashmir Bank Limited",
+      "lastPrice": 103.53,
+      "lstmBuyProbability": 0.8807,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CMSINFO",
+      "companyName": "CMS Info Systems Limited",
+      "lastPrice": 314.7,
+      "lstmBuyProbability": 0.88,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GROWW",
+      "companyName": "Billionbrains Garage Ventures Limited",
+      "lastPrice": 179.66,
+      "lstmBuyProbability": 0.8798,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "companyName": "Bajaj Holdings & Investment Limited",
+      "lastPrice": 11040,
+      "lstmBuyProbability": 0.8778,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHEKHAWATI",
+      "companyName": "Shekhawati Industries Limited",
+      "lastPrice": 14.11,
+      "lstmBuyProbability": 0.8769,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "METROBRAND",
+      "companyName": "Metro Brands Limited",
+      "lastPrice": 1043.9,
+      "lstmBuyProbability": 0.8759,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EIEL",
+      "companyName": "Enviro Infra Engineers Limited",
+      "lastPrice": 169.52,
+      "lstmBuyProbability": 0.8741,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GABRIEL",
+      "companyName": "Gabriel India Limited",
+      "lastPrice": 1012.5,
+      "lstmBuyProbability": 0.8737,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WIPRO",
+      "companyName": "Wipro Limited",
+      "lastPrice": 219.08,
+      "lstmBuyProbability": 0.8619,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ELGIEQUIP",
+      "companyName": "Elgi Equipments Limited",
+      "lastPrice": 512.25,
+      "lstmBuyProbability": 0.8599,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EPL",
+      "companyName": "EPL Limited",
+      "lastPrice": 220.65,
+      "lstmBuyProbability": 0.8592,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EMCURE",
+      "companyName": "Emcure Pharmaceuticals Limited",
+      "lastPrice": 1458.1,
+      "lstmBuyProbability": 0.8554,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HUDCO",
+      "companyName": "Housing & Urban Development Corporation Limited",
+      "lastPrice": 201.93,
+      "lstmBuyProbability": 0.8472,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "COFORGE",
+      "companyName": "Coforge Limited",
+      "lastPrice": 1421.5,
+      "lstmBuyProbability": 0.8449,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CONCORDBIO",
+      "companyName": "Concord Biotech Limited",
+      "lastPrice": 1228.9,
+      "lstmBuyProbability": 0.8434,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MSUMI",
+      "companyName": "Motherson Sumi Wiring India Limited",
+      "lastPrice": 43.27,
+      "lstmBuyProbability": 0.8396,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TRAVELFOOD",
+      "companyName": "Travel Food Services Limited",
+      "lastPrice": 1214.7,
+      "lstmBuyProbability": 0.8291,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DOMS",
+      "companyName": "DOMS Industries Limited",
+      "lastPrice": 2413.7,
+      "lstmBuyProbability": 0.8237,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NIITMTS",
+      "companyName": "NIIT Learning Systems Limited",
+      "lastPrice": 361.55,
+      "lstmBuyProbability": 0.8195,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ROHLTD",
+      "companyName": "Royal Orchid Hotels Limited",
+      "lastPrice": 384.85,
+      "lstmBuyProbability": 0.8118,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CENTRALBK",
+      "companyName": "Central Bank of India",
+      "lastPrice": 37.43,
+      "lstmBuyProbability": 0.8044,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CANTABIL",
+      "companyName": "Cantabil Retail India Limited",
+      "lastPrice": 311,
+      "lstmBuyProbability": 0.8012,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "V2RETAIL",
+      "companyName": "V2 Retail Limited",
+      "lastPrice": 2078.4,
+      "lstmBuyProbability": 0.7963,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RBZJEWEL",
+      "companyName": "RBZ Jewellers Limited",
+      "lastPrice": 152.12,
+      "lstmBuyProbability": 0.7921,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BORANA",
+      "companyName": "Borana Weaves Limited",
+      "lastPrice": 377.85,
+      "lstmBuyProbability": 0.7896,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TMB",
+      "companyName": "Tamilnad Mercantile Bank Limited",
+      "lastPrice": 657.95,
+      "lstmBuyProbability": 0.7889,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SAMPANN",
+      "companyName": "Sampann Utpadan India Limited",
+      "lastPrice": 32.12,
+      "lstmBuyProbability": 0.7887,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IOB",
+      "companyName": "Indian Overseas Bank",
+      "lastPrice": 35.2,
+      "lstmBuyProbability": 0.7782,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GARFIBRES",
+      "companyName": "Garware Technical Fibres Limited",
+      "lastPrice": 719.05,
+      "lstmBuyProbability": 0.7745,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "companyName": "Hindustan Unilever Limited",
+      "lastPrice": 2409.7,
+      "lstmBuyProbability": 0.7553,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SKYGOLD",
+      "companyName": "SKY GOLD AND DIAMONDS LIMITED",
+      "lastPrice": 368.2,
+      "lstmBuyProbability": 0.7491,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PACEDIGITK",
+      "companyName": "Pace Digitek Limited",
+      "lastPrice": 184.8,
+      "lstmBuyProbability": 0.747,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MPHASIS",
+      "companyName": "MphasiS Limited",
+      "lastPrice": 2464,
+      "lstmBuyProbability": 0.7468,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SILVERTUC",
+      "companyName": "Silver Touch Technologies Limited",
+      "lastPrice": 1337.2,
+      "lstmBuyProbability": 0.7365,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EIDPARRY",
+      "companyName": "EID Parry India Limited",
+      "lastPrice": 909.45,
+      "lstmBuyProbability": 0.7346,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHREEJISPG",
+      "companyName": "Shreeji Shipping Global Limited",
+      "lastPrice": 400,
+      "lstmBuyProbability": 0.7257,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUPRIYA",
+      "companyName": "Supriya Lifescience Limited",
+      "lastPrice": 688.7,
+      "lstmBuyProbability": 0.7256,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "OSWALAGRO",
+      "companyName": "Oswal Agro Mills Limited",
+      "lastPrice": 53.03,
+      "lstmBuyProbability": 0.7062,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JASH",
+      "companyName": "Jash Engineering Limited",
+      "lastPrice": 406.65,
+      "lstmBuyProbability": 0.7026,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDOSTAR",
+      "companyName": "IndoStar Capital Finance Limited",
+      "lastPrice": 242.66,
+      "lstmBuyProbability": 0.6934,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MAPMYINDIA",
+      "companyName": "C.E. Info Systems Limited",
+      "lastPrice": 1285.4,
+      "lstmBuyProbability": 0.6932,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EIHAHOTELS",
+      "companyName": "EIH Associated Hotels Limited",
+      "lastPrice": 338.8,
+      "lstmBuyProbability": 0.6932,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RUBICON",
+      "companyName": "Rubicon Research Limited",
+      "lastPrice": 772.25,
+      "lstmBuyProbability": 0.6659,
+      "classification": "BUY",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SYNCOMF",
+      "companyName": "Syncom Formulations (India) Limited",
+      "lastPrice": 14.26,
+      "lstmBuyProbability": 0.661,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "companyName": "ICICI Bank Limited",
+      "lastPrice": 1430,
+      "lstmBuyProbability": 0.6542,
+      "classification": "BUY",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MASTERTR",
+      "companyName": "Master Trust Limited",
+      "lastPrice": 90.66,
+      "lstmBuyProbability": 0.6447,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BROOKS",
+      "companyName": "Brooks Laboratories Limited",
+      "lastPrice": 77.35,
+      "lstmBuyProbability": 0.6268,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IDBI",
+      "companyName": "IDBI Bank Limited",
+      "lastPrice": 110.11,
+      "lstmBuyProbability": 0.6201,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHRADHA",
+      "companyName": "Shradha Infraprojects Limited",
+      "lastPrice": 37.67,
+      "lstmBuyProbability": 0.6166,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MENONBE",
+      "companyName": "Menon Bearings Limited",
+      "lastPrice": 119.26,
+      "lstmBuyProbability": 0.6104,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IVALUE",
+      "companyName": "Ivalue Infosolutions Limited",
+      "lastPrice": 247.1,
+      "lstmBuyProbability": 0.6083,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CCL",
+      "companyName": "CCL Products (India) Limited",
+      "lastPrice": 994.15,
+      "lstmBuyProbability": 0.5987,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MARUTI",
+      "companyName": "Maruti Suzuki India Limited",
+      "lastPrice": 15326,
+      "lstmBuyProbability": 0.5865,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KIRLPNU",
+      "companyName": "Kirloskar Pneumatic Company Limited",
+      "lastPrice": 1157,
+      "lstmBuyProbability": 0.5665,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TOUCHWOOD",
+      "companyName": "Touchwood Entertainment Limited",
+      "lastPrice": 91.97,
+      "lstmBuyProbability": 0.5571,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "XCHANGING",
+      "companyName": "Xchanging Solutions Limited",
+      "lastPrice": 69.87,
+      "lstmBuyProbability": 0.5498,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "STYL",
+      "companyName": "Seshaasai Technologies Limited",
+      "lastPrice": 265.9,
+      "lstmBuyProbability": 0.5471,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SBIN",
+      "companyName": "State Bank of India",
+      "lastPrice": 1192.4,
+      "lstmBuyProbability": 0.5468,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "companyName": "Data Patterns (India) Limited",
+      "lastPrice": 2783.3,
+      "lstmBuyProbability": 0.5425,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VSTIND",
+      "companyName": "VST Industries Limited",
+      "lastPrice": 239.37,
+      "lstmBuyProbability": 0.5275,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NDRAUTO",
+      "companyName": "Ndr Auto Components Limited",
+      "lastPrice": 764.2,
+      "lstmBuyProbability": 0.5023,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ROLEXRINGS",
+      "companyName": "Rolex Rings Limited",
+      "lastPrice": 144.35,
+      "lstmBuyProbability": 0.501,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FOSECOIND",
+      "companyName": "Foseco India Limited",
+      "lastPrice": 4811,
+      "lstmBuyProbability": 0.4866,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "companyName": "Divi's Laboratories Limited",
+      "lastPrice": 6185,
+      "lstmBuyProbability": 0.4638,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JUSTDIAL",
+      "companyName": "Just Dial Limited",
+      "lastPrice": 671.9,
+      "lstmBuyProbability": 0.4512,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SIGNPOST",
+      "companyName": "Signpost India Limited",
+      "lastPrice": 246.91,
+      "lstmBuyProbability": 0.4488,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JBCHEPHARM",
+      "companyName": "JB Chemicals & Pharmaceuticals Limited",
+      "lastPrice": 1910.1,
+      "lstmBuyProbability": 0.403,
+      "classification": "SELL",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "STYLAMIND",
+      "companyName": "Stylam Industries Limited",
+      "lastPrice": 2206.6,
+      "lstmBuyProbability": 0.3938,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FINEORG",
+      "companyName": "Fine Organic Industries Limited",
+      "lastPrice": 4596.6,
+      "lstmBuyProbability": 0.3836,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TATAELXSI",
+      "companyName": "Tata Elxsi Limited",
+      "lastPrice": 4976,
+      "lstmBuyProbability": 0.3822,
+      "classification": "SELL",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GOLDIAM",
+      "companyName": "Goldiam International Limited",
+      "lastPrice": 383.75,
+      "lstmBuyProbability": 0.3685,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CLEAN",
+      "companyName": "Clean Science and Technology Limited",
+      "lastPrice": 773.05,
+      "lstmBuyProbability": 0.3671,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PETRONET",
+      "companyName": "Petronet LNG Limited",
+      "lastPrice": 297.15,
+      "lstmBuyProbability": 0.3596,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SOUTHBANK",
+      "companyName": "The South Indian Bank Limited",
+      "lastPrice": 40.15,
+      "lstmBuyProbability": 0.3476,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GATECH",
+      "companyName": "GACM Technologies Limited",
+      "lastPrice": 0.49,
+      "lstmBuyProbability": 0.3445,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GATECHDVR",
+      "companyName": "GACM Technologies Limited",
+      "lastPrice": 0.49,
+      "lstmBuyProbability": 0.3421,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HAVELLS",
+      "companyName": "Havells India Limited",
+      "lastPrice": 1400.5,
+      "lstmBuyProbability": 0.3406,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SIEMENS",
+      "companyName": "Siemens Limited",
+      "lastPrice": 3148.5,
+      "lstmBuyProbability": 0.3357,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GMDCLTD",
+      "companyName": "Gujarat Mineral Development Corporation Limited",
+      "lastPrice": 591.45,
+      "lstmBuyProbability": 0.334,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MCLOUD",
+      "companyName": "Magellanic Cloud Limited",
+      "lastPrice": 28.51,
+      "lstmBuyProbability": 0.3264,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RMDRIP",
+      "companyName": "R M Drip and Sprinklers Systems Limited",
+      "lastPrice": 114.28,
+      "lstmBuyProbability": 0.315,
+      "classification": "SELL",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CROWN",
+      "companyName": "Crown Lifters Limited",
+      "lastPrice": 155.34,
+      "lstmBuyProbability": 0.3138,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDIASHLTR",
+      "companyName": "India Shelter Finance Corporation Limited",
+      "lastPrice": 742.15,
+      "lstmBuyProbability": 0.3108,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "STUDDS",
+      "companyName": "Studds Accessories Limited",
+      "lastPrice": 520.25,
+      "lstmBuyProbability": 0.31,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GHCL",
+      "companyName": "GHCL Limited",
+      "lastPrice": 509.45,
+      "lstmBuyProbability": 0.3089,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MANINFRA",
+      "companyName": "Man Infraconstruction Limited",
+      "lastPrice": 113.32,
+      "lstmBuyProbability": 0.3024,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "THOMASCOTT",
+      "companyName": "Thomas Scott (India) Limited",
+      "lastPrice": 329.6,
+      "lstmBuyProbability": 0.3003,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UNOMINDA",
+      "companyName": "UNO Minda Limited",
+      "lastPrice": 1247.9,
+      "lstmBuyProbability": 0.2927,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JAICORPLTD",
+      "companyName": "Jai Corp Limited",
+      "lastPrice": 117.76,
+      "lstmBuyProbability": 0.2819,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KIRLOSENG",
+      "companyName": "Kirloskar Oil Engines Limited",
+      "lastPrice": 1337,
+      "lstmBuyProbability": 0.2819,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SEAMECLTD",
+      "companyName": "Seamec Limited",
+      "lastPrice": 1367,
+      "lstmBuyProbability": 0.2767,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BDL",
+      "companyName": "Bharat Dynamics Limited",
+      "lastPrice": 1271.6,
+      "lstmBuyProbability": 0.2762,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KIRLOSBROS",
+      "companyName": "Kirloskar Brothers Limited",
+      "lastPrice": 1618.9,
+      "lstmBuyProbability": 0.272,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SPIC",
+      "companyName": "Southern Petrochemicals Industries Corporation  Limited",
+      "lastPrice": 70.79,
+      "lstmBuyProbability": 0.2545,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "companyName": "Bajaj Finance Limited",
+      "lastPrice": 999.1,
+      "lstmBuyProbability": 0.2531,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "companyName": "Hitachi Energy India Limited",
+      "lastPrice": 22702,
+      "lstmBuyProbability": 0.2458,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RADICO",
+      "companyName": "Radico Khaitan Limited",
+      "lastPrice": 2831.2,
+      "lstmBuyProbability": 0.2435,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MVGJL",
+      "companyName": "Manoj Vaibhav Gems N Jewellers Limited",
+      "lastPrice": 176.23,
+      "lstmBuyProbability": 0.2431,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IREDA",
+      "companyName": "Indian Renewable Energy Development Agency Limited",
+      "lastPrice": 125.22,
+      "lstmBuyProbability": 0.2404,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RITES",
+      "companyName": "RITES Limited",
+      "lastPrice": 222.65,
+      "lstmBuyProbability": 0.2389,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AMRUTANJAN",
+      "companyName": "Amrutanjan Health Care Limited",
+      "lastPrice": 636.6,
+      "lstmBuyProbability": 0.2218,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TEGA",
+      "companyName": "Tega Industries Limited",
+      "lastPrice": 1768.8,
+      "lstmBuyProbability": 0.2189,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JSWINFRA",
+      "companyName": "JSW Infrastructure Limited",
+      "lastPrice": 263.15,
+      "lstmBuyProbability": 0.2163,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SOUTHWEST",
+      "companyName": "South West Pinnacle Exploration Limited",
+      "lastPrice": 193.06,
+      "lstmBuyProbability": 0.2053,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ICICIGI",
+      "companyName": "ICICI Lombard General Insurance Company Limited",
+      "lastPrice": 1919.8,
+      "lstmBuyProbability": 0.195,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HSCL",
+      "companyName": "Himadri Speciality Chemical Limited",
+      "lastPrice": 452.25,
+      "lstmBuyProbability": 0.1924,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PARADEEP",
+      "companyName": "Paradeep Phosphates Limited",
+      "lastPrice": 123.38,
+      "lstmBuyProbability": 0.1872,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GODREJAGRO",
+      "companyName": "Godrej Agrovet Limited",
+      "lastPrice": 633,
+      "lstmBuyProbability": 0.1815,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MARKOLINES",
+      "companyName": "Markolines Pavement Technologies Limited",
+      "lastPrice": 160.31,
+      "lstmBuyProbability": 0.1786,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BEPL",
+      "companyName": "Bhansali Engineering Polymers Limited",
+      "lastPrice": 85.96,
+      "lstmBuyProbability": 0.1752,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "companyName": "Kalyan Jewellers India Limited",
+      "lastPrice": 432.5,
+      "lstmBuyProbability": 0.1732,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "companyName": "JM Financial Limited",
+      "lastPrice": 141.1,
+      "lstmBuyProbability": 0.1671,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NESCO",
+      "companyName": "Nesco Limited",
+      "lastPrice": 1214.8,
+      "lstmBuyProbability": 0.165,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUMICHEM",
+      "companyName": "Sumitomo Chemical India Limited",
+      "lastPrice": 413.8,
+      "lstmBuyProbability": 0.164,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TPLPLASTEH",
+      "companyName": "TPL Plastech Limited",
+      "lastPrice": 70.39,
+      "lstmBuyProbability": 0.1599,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CNL",
+      "companyName": "Creative Newtech Limited",
+      "lastPrice": 654.1,
+      "lstmBuyProbability": 0.1535,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "POWERGRID",
+      "companyName": "Power Grid Corporation of India Limited",
+      "lastPrice": 293.9,
+      "lstmBuyProbability": 0.1501,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SYMPHONY",
+      "companyName": "Symphony Limited",
+      "lastPrice": 934.35,
+      "lstmBuyProbability": 0.148,
+      "classification": "SELL",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UTIAMC",
+      "companyName": "UTI Asset Management Company Limited",
+      "lastPrice": 1078.15,
+      "lstmBuyProbability": 0.1479,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AIIL",
+      "companyName": "Authum Investment & Infrastructure Limited",
+      "lastPrice": 495.7,
+      "lstmBuyProbability": 0.147,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AADHARHFC",
+      "companyName": "Aadhar Housing Finance Limited",
+      "lastPrice": 471,
+      "lstmBuyProbability": 0.1456,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DODLA",
+      "companyName": "Dodla Dairy Limited",
+      "lastPrice": 1222.7,
+      "lstmBuyProbability": 0.1393,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PNBGILTS",
+      "companyName": "PNB Gilts Limited",
+      "lastPrice": 80.4,
+      "lstmBuyProbability": 0.1322,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VADILALIND",
+      "companyName": "Vadilal Industries Limited",
+      "lastPrice": 5182.7,
+      "lstmBuyProbability": 0.1314,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EPIGRAL",
+      "companyName": "Epigral Limited",
+      "lastPrice": 1002.3,
+      "lstmBuyProbability": 0.1305,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JKCEMENT",
+      "companyName": "JK Cement Limited",
+      "lastPrice": 5812,
+      "lstmBuyProbability": 0.1273,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TINNARUBR",
+      "companyName": "Tinna Rubber and Infrastructure Limited",
+      "lastPrice": 774.05,
+      "lstmBuyProbability": 0.1238,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ARKADE",
+      "companyName": "Arkade Developers Limited",
+      "lastPrice": 121.22,
+      "lstmBuyProbability": 0.1222,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUNTV",
+      "companyName": "Sun TV Network Limited",
+      "lastPrice": 601.9,
+      "lstmBuyProbability": 0.122,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UTTAMSUGAR",
+      "companyName": "Uttam Sugar Mills Limited",
+      "lastPrice": 221.23,
+      "lstmBuyProbability": 0.1182,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "STAR",
+      "companyName": "Strides Pharma Science Limited",
+      "lastPrice": 865.75,
+      "lstmBuyProbability": 0.1142,
+      "classification": "SELL",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RAINBOW",
+      "companyName": "Rainbow Childrens Medicare Limited",
+      "lastPrice": 1215.7,
+      "lstmBuyProbability": 0.1134,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CERA",
+      "companyName": "Cera Sanitaryware Limited",
+      "lastPrice": 5191.5,
+      "lstmBuyProbability": 0.1131,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GRAVITA",
+      "companyName": "Gravita India Limited",
+      "lastPrice": 1672.3,
+      "lstmBuyProbability": 0.1079,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EXPLEOSOL",
+      "companyName": "Expleo Solutions Limited",
+      "lastPrice": 844.45,
+      "lstmBuyProbability": 0.1061,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FIVESTAR",
+      "companyName": "Five-Star Business Finance Limited",
+      "lastPrice": 440.3,
+      "lstmBuyProbability": 0.1033,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PANAMAPET",
+      "companyName": "Panama Petrochem Limited",
+      "lastPrice": 295.85,
+      "lstmBuyProbability": 0.1017,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TECHM",
+      "companyName": "Tech Mahindra Limited",
+      "lastPrice": 1536.6,
+      "lstmBuyProbability": 0.0997,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AIAENG",
+      "companyName": "AIA Engineering Limited",
+      "lastPrice": 3951.1,
+      "lstmBuyProbability": 0.099,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHANTIGOLD",
+      "companyName": "Shanti Gold International Limited",
+      "lastPrice": 217.93,
+      "lstmBuyProbability": 0.092,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AGROPHOS",
+      "companyName": "Agro Phos India Limited",
+      "lastPrice": 35.45,
+      "lstmBuyProbability": 0.0884,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VBL",
+      "companyName": "Varun Beverages Limited",
+      "lastPrice": 455.7,
+      "lstmBuyProbability": 0.0882,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DRREDDY",
+      "companyName": "Dr. Reddy's Laboratories Limited",
+      "lastPrice": 1274.9,
+      "lstmBuyProbability": 0.0876,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TORNTPOWER",
+      "companyName": "Torrent Power Limited",
+      "lastPrice": 1453.7,
+      "lstmBuyProbability": 0.0821,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CSBBANK",
+      "companyName": "CSB Bank Limited",
+      "lastPrice": 403.85,
+      "lstmBuyProbability": 0.0817,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CELLO",
+      "companyName": "Cello World Limited",
+      "lastPrice": 507.65,
+      "lstmBuyProbability": 0.0783,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NBCC",
+      "companyName": "NBCC (India) Limited",
+      "lastPrice": 100.5,
+      "lstmBuyProbability": 0.0765,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VASCONEQ",
+      "companyName": "Vascon Engineers Limited",
+      "lastPrice": 40.95,
+      "lstmBuyProbability": 0.0743,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "companyName": "Navin Fluorine International Limited",
+      "lastPrice": 6587,
+      "lstmBuyProbability": 0.0737,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CARYSIL",
+      "companyName": "CARYSIL LIMITED",
+      "lastPrice": 968.9,
+      "lstmBuyProbability": 0.073,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AXISBANK",
+      "companyName": "Axis Bank Limited",
+      "lastPrice": 1340,
+      "lstmBuyProbability": 0.0725,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CSLFINANCE",
+      "companyName": "CSL Finance Limited",
+      "lastPrice": 262.7,
+      "lstmBuyProbability": 0.0724,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BETA",
+      "companyName": "Beta Drugs Limited",
+      "lastPrice": 1344.3,
+      "lstmBuyProbability": 0.0722,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "companyName": "Shriram Finance Limited",
+      "lastPrice": 1082.8,
+      "lstmBuyProbability": 0.0709,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ZFCVINDIA",
+      "companyName": "ZF Commercial Vehicle Control Systems India Limited",
+      "lastPrice": 15816,
+      "lstmBuyProbability": 0.0678,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SPECTRUM",
+      "companyName": "Spectrum Electrical Industries Limited",
+      "lastPrice": 1308.4,
+      "lstmBuyProbability": 0.0674,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ADFFOODS",
+      "companyName": "ADF Foods Limited",
+      "lastPrice": 217.35,
+      "lstmBuyProbability": 0.0665,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UNIPARTS",
+      "companyName": "Uniparts India Limited",
+      "lastPrice": 516.65,
+      "lstmBuyProbability": 0.066,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DELTACORP",
+      "companyName": "Delta Corp Limited",
+      "lastPrice": 68.23,
+      "lstmBuyProbability": 0.0653,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BCG",
+      "companyName": "Brightcom Group Limited",
+      "lastPrice": 14.23,
+      "lstmBuyProbability": 0.0649,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SAFARI",
+      "companyName": "Safari Industries (India) Limited",
+      "lastPrice": 1838.7,
+      "lstmBuyProbability": 0.0645,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IPL",
+      "companyName": "India Pesticides Limited",
+      "lastPrice": 167.77,
+      "lstmBuyProbability": 0.0639,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HERITGFOOD",
+      "companyName": "Heritage Foods Limited",
+      "lastPrice": 364.8,
+      "lstmBuyProbability": 0.0639,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DBCORP",
+      "companyName": "D.B.Corp Limited",
+      "lastPrice": 238.47,
+      "lstmBuyProbability": 0.0627,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SENORES",
+      "companyName": "Senores Pharmaceuticals Limited",
+      "lastPrice": 803,
+      "lstmBuyProbability": 0.0624,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ALEMBICLTD",
+      "companyName": "Alembic Limited",
+      "lastPrice": 98.58,
+      "lstmBuyProbability": 0.0606,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FMGOETZE",
+      "companyName": "Federal-Mogul Goetze (India) Limited.",
+      "lastPrice": 441.65,
+      "lstmBuyProbability": 0.0602,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "POCL",
+      "companyName": "Pondy Oxides & Chemicals Limited",
+      "lastPrice": 1222.5,
+      "lstmBuyProbability": 0.0599,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AAVAS",
+      "companyName": "Aavas Financiers Limited",
+      "lastPrice": 1308.5,
+      "lstmBuyProbability": 0.0588,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DIFFNKG",
+      "companyName": "Diffusion Engineers Limited",
+      "lastPrice": 275.45,
+      "lstmBuyProbability": 0.0585,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ACC",
+      "companyName": "ACC Limited",
+      "lastPrice": 1671.3,
+      "lstmBuyProbability": 0.0582,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CGCL",
+      "companyName": "Capri Global Capital Limited",
+      "lastPrice": 179.3,
+      "lstmBuyProbability": 0.0573,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TBOTEK",
+      "companyName": "TBO Tek Limited",
+      "lastPrice": 1472,
+      "lstmBuyProbability": 0.0572,
+      "classification": "SELL",
+      "inferredLabel": "HIGH_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KELLTONTEC",
+      "companyName": "Kellton Tech Solutions Limited",
+      "lastPrice": 18.19,
+      "lstmBuyProbability": 0.0566,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "companyName": "Bank of Baroda",
+      "lastPrice": 289.85,
+      "lstmBuyProbability": 0.0546,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JAYSREETEA",
+      "companyName": "Jayshree Tea & Industries Limited",
+      "lastPrice": 84.13,
+      "lstmBuyProbability": 0.0543,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "companyName": "Motilal Oswal Financial Services Limited",
+      "lastPrice": 803.35,
+      "lstmBuyProbability": 0.0542,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JARO",
+      "companyName": "Jaro Institute of Technology Management and Research Limited",
+      "lastPrice": 477.4,
+      "lstmBuyProbability": 0.0508,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "companyName": "HDFC Bank Limited",
+      "lastPrice": 920.6,
+      "lstmBuyProbability": 0.0506,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GKSL",
+      "companyName": "Gujarat Kidney And Super Speciality Limited",
+      "lastPrice": 114.15,
+      "lstmBuyProbability": 0.0502,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CGPOWER",
+      "companyName": "CG Power and Industrial Solutions Limited",
+      "lastPrice": 685.1,
+      "lstmBuyProbability": 0.049,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CAPACITE",
+      "companyName": "Capacit'e Infraprojects Limited",
+      "lastPrice": 264.63,
+      "lstmBuyProbability": 0.0486,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KMSUGAR",
+      "companyName": "K.M.Sugar Mills Limited",
+      "lastPrice": 25.54,
+      "lstmBuyProbability": 0.0485,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RAILTEL",
+      "companyName": "Railtel Corporation Of India Limited",
+      "lastPrice": 336.25,
+      "lstmBuyProbability": 0.0477,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BALMLAWRIE",
+      "companyName": "Balmer Lawrie & Company Limited",
+      "lastPrice": 179.23,
+      "lstmBuyProbability": 0.0471,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DLF",
+      "companyName": "DLF Limited",
+      "lastPrice": 651.8,
+      "lstmBuyProbability": 0.0453,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IMFA",
+      "companyName": "Indian Metals & Ferro Alloys Limited",
+      "lastPrice": 1459.4,
+      "lstmBuyProbability": 0.0438,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GALLANTT",
+      "companyName": "Gallantt Ispat Limited",
+      "lastPrice": 576.85,
+      "lstmBuyProbability": 0.0423,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JGCHEM",
+      "companyName": "J.G.Chemicals Limited",
+      "lastPrice": 400.75,
+      "lstmBuyProbability": 0.0419,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MBEL",
+      "companyName": "M & B Engineering Limited",
+      "lastPrice": 333.15,
+      "lstmBuyProbability": 0.0418,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WENDT",
+      "companyName": "Wendt (India) Limited",
+      "lastPrice": 7055,
+      "lstmBuyProbability": 0.0405,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SCI",
+      "companyName": "Shipping Corporation Of India Limited",
+      "lastPrice": 273.62,
+      "lstmBuyProbability": 0.0399,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TIIL",
+      "companyName": "Technocraft Industries (India) Limited",
+      "lastPrice": 2609.9,
+      "lstmBuyProbability": 0.0388,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GRINDWELL",
+      "companyName": "Grindwell Norton Limited",
+      "lastPrice": 1650,
+      "lstmBuyProbability": 0.0386,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AGI",
+      "companyName": "AGI Greenpac Limited",
+      "lastPrice": 638.6,
+      "lstmBuyProbability": 0.0383,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "companyName": "Asian Paints Limited",
+      "lastPrice": 2410.5,
+      "lstmBuyProbability": 0.0383,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DABUR",
+      "companyName": "Dabur India Limited",
+      "lastPrice": 519.55,
+      "lstmBuyProbability": 0.0375,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VAIBHAVGBL",
+      "companyName": "Vaibhav Global Limited",
+      "lastPrice": 256.87,
+      "lstmBuyProbability": 0.036,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SURYAROSNI",
+      "companyName": "Surya Roshni Limited",
+      "lastPrice": 227.4,
+      "lstmBuyProbability": 0.036,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MASTEK",
+      "companyName": "Mastek Limited",
+      "lastPrice": 1790.3,
+      "lstmBuyProbability": 0.0353,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CHOICEIN",
+      "companyName": "Choice International Limited",
+      "lastPrice": 766.65,
+      "lstmBuyProbability": 0.0352,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UNICHEMLAB",
+      "companyName": "Unichem Laboratories Limited",
+      "lastPrice": 383.9,
+      "lstmBuyProbability": 0.0349,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RAMKY",
+      "companyName": "Ramky Infrastructure Limited",
+      "lastPrice": 471.7,
+      "lstmBuyProbability": 0.0349,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ENDURANCE",
+      "companyName": "Endurance Technologies Limited",
+      "lastPrice": 2557.6,
+      "lstmBuyProbability": 0.0348,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RATNAMANI",
+      "companyName": "Ratnamani Metals & Tubes Limited",
+      "lastPrice": 2324.4,
+      "lstmBuyProbability": 0.0339,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ZENTEC",
+      "companyName": "Zen Technologies Limited",
+      "lastPrice": 1347,
+      "lstmBuyProbability": 0.0327,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "companyName": "Supreme Industries Limited",
+      "lastPrice": 3844.2,
+      "lstmBuyProbability": 0.0319,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "STARCEMENT",
+      "companyName": "Star Cement Limited",
+      "lastPrice": 218.94,
+      "lstmBuyProbability": 0.0318,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IRFC",
+      "companyName": "Indian Railway Finance Corporation Limited",
+      "lastPrice": 113.53,
+      "lstmBuyProbability": 0.0317,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "companyName": "Time Technoplast Limited",
+      "lastPrice": 197.89,
+      "lstmBuyProbability": 0.0315,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CUB",
+      "companyName": "City Union Bank Limited",
+      "lastPrice": 286.4,
+      "lstmBuyProbability": 0.0312,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CIEINDIA",
+      "companyName": "CIE Automotive India Limited",
+      "lastPrice": 449.8,
+      "lstmBuyProbability": 0.0305,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SANGHVIMOV",
+      "companyName": "Sanghvi Movers Limited",
+      "lastPrice": 296.05,
+      "lstmBuyProbability": 0.0303,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RAMAPHO",
+      "companyName": "Rama Phosphates Limited",
+      "lastPrice": 151.03,
+      "lstmBuyProbability": 0.0303,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GALAPREC",
+      "companyName": "Gala Precision Engineering Limited",
+      "lastPrice": 788.95,
+      "lstmBuyProbability": 0.0294,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BANKINDIA",
+      "companyName": "Bank of India",
+      "lastPrice": 165.28,
+      "lstmBuyProbability": 0.0293,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PARKHOSPS",
+      "companyName": "Park Medi World Limited",
+      "lastPrice": 172.23,
+      "lstmBuyProbability": 0.0291,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PUNJABCHEM",
+      "companyName": "Punjab Chemicals & Crop Protection Limited",
+      "lastPrice": 1138.2,
+      "lstmBuyProbability": 0.0284,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DCBBANK",
+      "companyName": "DCB Bank Limited",
+      "lastPrice": 190.31,
+      "lstmBuyProbability": 0.0283,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SKIPPER",
+      "companyName": "Skipper Limited",
+      "lastPrice": 381.15,
+      "lstmBuyProbability": 0.0282,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JSL",
+      "companyName": "Jindal Stainless Limited",
+      "lastPrice": 799.6,
+      "lstmBuyProbability": 0.0281,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HINDOILEXP",
+      "companyName": "Hindustan Oil Exploration Company Limited",
+      "lastPrice": 152.2,
+      "lstmBuyProbability": 0.0277,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GALAXYSURF",
+      "companyName": "Galaxy Surfactants Limited",
+      "lastPrice": 1870,
+      "lstmBuyProbability": 0.0271,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TALBROAUTO",
+      "companyName": "Talbros Automotive Components Limited",
+      "lastPrice": 283.95,
+      "lstmBuyProbability": 0.0267,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PIIND",
+      "companyName": "PI Industries Limited",
+      "lastPrice": 3222.3,
+      "lstmBuyProbability": 0.0265,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "THEJO",
+      "companyName": "Thejo Engineering Limited",
+      "lastPrice": 1665.6,
+      "lstmBuyProbability": 0.0264,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MARKSANS",
+      "companyName": "Marksans Pharma Limited",
+      "lastPrice": 187.87,
+      "lstmBuyProbability": 0.0261,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BALRAMCHIN",
+      "companyName": "Balrampur Chini Mills Limited",
+      "lastPrice": 460.45,
+      "lstmBuyProbability": 0.0261,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ORBTEXP",
+      "companyName": "Orbit Exports Limited",
+      "lastPrice": 187.24,
+      "lstmBuyProbability": 0.026,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EMUDHRA",
+      "companyName": "eMudhra Limited",
+      "lastPrice": 499.65,
+      "lstmBuyProbability": 0.0259,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PIXTRANS",
+      "companyName": "Pix Transmissions Limited",
+      "lastPrice": 1479.5,
+      "lstmBuyProbability": 0.0253,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MRF",
+      "companyName": "MRF Limited",
+      "lastPrice": 151210,
+      "lstmBuyProbability": 0.0253,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EMSLIMITED",
+      "companyName": "EMS Limited",
+      "lastPrice": 351.1,
+      "lstmBuyProbability": 0.0248,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "360ONE",
+      "companyName": "360 ONE WAM LIMITED",
+      "lastPrice": 1144.4,
+      "lstmBuyProbability": 0.0243,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "REDTAPE",
+      "companyName": "Redtape Limited",
+      "lastPrice": 130.48,
+      "lstmBuyProbability": 0.024,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GRINFRA",
+      "companyName": "G R Infraprojects Limited",
+      "lastPrice": 978.5,
+      "lstmBuyProbability": 0.0239,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VSTTILLERS",
+      "companyName": "V.S.T Tillers Tractors Limited",
+      "lastPrice": 5882,
+      "lstmBuyProbability": 0.0239,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AUBANK",
+      "companyName": "AU Small Finance Bank Limited",
+      "lastPrice": 1000.6,
+      "lstmBuyProbability": 0.0237,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "POWERMECH",
+      "companyName": "Power Mech Projects Limited",
+      "lastPrice": 2141.2,
+      "lstmBuyProbability": 0.0232,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EIHOTEL",
+      "companyName": "EIH Limited",
+      "lastPrice": 333.8,
+      "lstmBuyProbability": 0.0231,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SDBL",
+      "companyName": "Som Distilleries & Breweries Limited",
+      "lastPrice": 87.7,
+      "lstmBuyProbability": 0.023,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FINCABLES",
+      "companyName": "Finolex Cables Limited",
+      "lastPrice": 819.1,
+      "lstmBuyProbability": 0.0224,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HONDAPOWER",
+      "companyName": "Honda India Power Products Limited",
+      "lastPrice": 2315.4,
+      "lstmBuyProbability": 0.0223,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INTELLECT",
+      "companyName": "Intellect Design Arena Limited",
+      "lastPrice": 711.2,
+      "lstmBuyProbability": 0.0221,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GRWRHITECH",
+      "companyName": "Garware Hi-Tech Films Limited",
+      "lastPrice": 4171.4,
+      "lstmBuyProbability": 0.0219,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IOC",
+      "companyName": "Indian Oil Corporation Limited",
+      "lastPrice": 178.11,
+      "lstmBuyProbability": 0.0219,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "companyName": "Sun Pharmaceutical Industries Limited",
+      "lastPrice": 1714.9,
+      "lstmBuyProbability": 0.0214,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JINDALPHOT",
+      "companyName": "Jindal Photo Limited",
+      "lastPrice": 1438.8,
+      "lstmBuyProbability": 0.0212,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ARE&M",
+      "companyName": "Amara Raja Energy & Mobility Limited",
+      "lastPrice": 861.45,
+      "lstmBuyProbability": 0.0212,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FSL",
+      "companyName": "Firstsource Solutions Limited",
+      "lastPrice": 273.8,
+      "lstmBuyProbability": 0.0212,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TECHNOE",
+      "companyName": "Techno Electric & Engineering Company Limited",
+      "lastPrice": 1081.65,
+      "lstmBuyProbability": 0.0208,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HAPPYFORGE",
+      "companyName": "Happy Forgings Limited",
+      "lastPrice": 1286.6,
+      "lstmBuyProbability": 0.0207,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FEDFINA",
+      "companyName": "Fedbank Financial Services Limited",
+      "lastPrice": 146.14,
+      "lstmBuyProbability": 0.0203,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PICCADIL",
+      "companyName": "Piccadily Agro Industries Limited",
+      "lastPrice": 612.35,
+      "lstmBuyProbability": 0.0202,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUMEETINDS",
+      "companyName": "Sumeet Industries Limited",
+      "lastPrice": 26.09,
+      "lstmBuyProbability": 0.02,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HONAUT",
+      "companyName": "Honeywell Automation India Limited",
+      "lastPrice": 31865,
+      "lstmBuyProbability": 0.0197,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUNDARMFIN",
+      "companyName": "Sundaram Finance Limited",
+      "lastPrice": 5483.5,
+      "lstmBuyProbability": 0.0196,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NAVA",
+      "companyName": "NAVA LIMITED",
+      "lastPrice": 567,
+      "lstmBuyProbability": 0.0195,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NATHBIOGEN",
+      "companyName": "Nath Bio-Genes (India) Limited",
+      "lastPrice": 150.92,
+      "lstmBuyProbability": 0.0195,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AARTIDRUGS",
+      "companyName": "Aarti Drugs Limited",
+      "lastPrice": 375.15,
+      "lstmBuyProbability": 0.0193,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHAREINDIA",
+      "companyName": "Share India Securities Limited",
+      "lastPrice": 151.57,
+      "lstmBuyProbability": 0.0192,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "USHAMART",
+      "companyName": "Usha Martin Limited",
+      "lastPrice": 423.75,
+      "lstmBuyProbability": 0.0192,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KEI",
+      "companyName": "KEI Industries Limited",
+      "lastPrice": 4591.3,
+      "lstmBuyProbability": 0.0191,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDIGOPNTS",
+      "companyName": "Indigo Paints Limited",
+      "lastPrice": 997.4,
+      "lstmBuyProbability": 0.0189,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDHOTEL",
+      "companyName": "The Indian Hotels Company Limited",
+      "lastPrice": 712,
+      "lstmBuyProbability": 0.0189,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BERGEPAINT",
+      "companyName": "Berger Paints (I) Limited",
+      "lastPrice": 460.75,
+      "lstmBuyProbability": 0.0188,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SAILIFE",
+      "companyName": "Sai Life Sciences Limited",
+      "lastPrice": 930,
+      "lstmBuyProbability": 0.0186,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "APLLTD",
+      "companyName": "Alembic Pharmaceuticals Limited",
+      "lastPrice": 789.9,
+      "lstmBuyProbability": 0.0185,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CESC",
+      "companyName": "CESC Limited",
+      "lastPrice": 154.06,
+      "lstmBuyProbability": 0.0184,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SPAL",
+      "companyName": "S. P. Apparels Limited",
+      "lastPrice": 713.1,
+      "lstmBuyProbability": 0.0181,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FLAIR",
+      "companyName": "Flair Writing Industries Limited",
+      "lastPrice": 322.4,
+      "lstmBuyProbability": 0.018,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDOBORAX",
+      "companyName": "Indo Borax & Chemicals Limited",
+      "lastPrice": 243.93,
+      "lstmBuyProbability": 0.018,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "THERMAX",
+      "companyName": "Thermax Limited",
+      "lastPrice": 2831.6,
+      "lstmBuyProbability": 0.0179,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SBICARD",
+      "companyName": "SBI Cards and Payment Services Limited",
+      "lastPrice": 772.8,
+      "lstmBuyProbability": 0.0177,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PNB",
+      "companyName": "Punjab National Bank",
+      "lastPrice": 120.96,
+      "lstmBuyProbability": 0.0176,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INNOVACAP",
+      "companyName": "Innova Captab Limited",
+      "lastPrice": 691.7,
+      "lstmBuyProbability": 0.0175,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JINDRILL",
+      "companyName": "Jindal Drilling And Industries Limited",
+      "lastPrice": 488.85,
+      "lstmBuyProbability": 0.0172,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SIYSIL",
+      "companyName": "Siyaram Silk Mills Limited",
+      "lastPrice": 576.25,
+      "lstmBuyProbability": 0.0172,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUBROS",
+      "companyName": "Subros Limited",
+      "lastPrice": 821.7,
+      "lstmBuyProbability": 0.017,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JAMNAAUTO",
+      "companyName": "Jamna Auto Industries Limited",
+      "lastPrice": 136.98,
+      "lstmBuyProbability": 0.0168,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KKCL",
+      "companyName": "Kewal Kiran Clothing Limited",
+      "lastPrice": 514.6,
+      "lstmBuyProbability": 0.0165,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "STYRENIX",
+      "companyName": "Styrenix Performance Materials Limited",
+      "lastPrice": 1982.2,
+      "lstmBuyProbability": 0.0164,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "STEELCITY",
+      "companyName": "Steel City Securities Limited",
+      "lastPrice": 82.96,
+      "lstmBuyProbability": 0.0161,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IONEXCHANG",
+      "companyName": "ION Exchange (India) Limited",
+      "lastPrice": 386.5,
+      "lstmBuyProbability": 0.016,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BHAGERIA",
+      "companyName": "Bhageria Industries Limited",
+      "lastPrice": 159.15,
+      "lstmBuyProbability": 0.016,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PAISALO",
+      "companyName": "Paisalo Digital Limited",
+      "lastPrice": 34.94,
+      "lstmBuyProbability": 0.0159,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SATIN",
+      "companyName": "Satin Creditcare Network Limited",
+      "lastPrice": 155.69,
+      "lstmBuyProbability": 0.0159,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KNRCON",
+      "companyName": "KNR Constructions Limited",
+      "lastPrice": 146.48,
+      "lstmBuyProbability": 0.0158,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AFFLE",
+      "companyName": "Affle 3i Limited",
+      "lastPrice": 1623.5,
+      "lstmBuyProbability": 0.0157,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ASALCBR",
+      "companyName": "Associated Alcohols & Breweries Ltd.",
+      "lastPrice": 890.6,
+      "lstmBuyProbability": 0.0156,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CLSEL",
+      "companyName": "Chaman Lal Setia Exports Limited",
+      "lastPrice": 274.78,
+      "lstmBuyProbability": 0.0156,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ANGELONE",
+      "companyName": "Angel One Limited",
+      "lastPrice": 2752,
+      "lstmBuyProbability": 0.0156,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DOLATALGO",
+      "companyName": "Dolat Algotech Limited",
+      "lastPrice": 77.57,
+      "lstmBuyProbability": 0.0154,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BALKRISIND",
+      "companyName": "Balkrishna Industries Limited",
+      "lastPrice": 2641.3,
+      "lstmBuyProbability": 0.0152,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "companyName": "Cochin Shipyard Limited",
+      "lastPrice": 1500.4,
+      "lstmBuyProbability": 0.0151,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHREEPUSHK",
+      "companyName": "Shree Pushkar Chemicals & Fertilisers Limited",
+      "lastPrice": 349.45,
+      "lstmBuyProbability": 0.0151,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JKTYRE",
+      "companyName": "JK Tyre & Industries Limited",
+      "lastPrice": 582.75,
+      "lstmBuyProbability": 0.0151,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GPIL",
+      "companyName": "Godawari Power And Ispat limited",
+      "lastPrice": 265.4,
+      "lstmBuyProbability": 0.015,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RUCHIRA",
+      "companyName": "Ruchira Papers Limited",
+      "lastPrice": 126.94,
+      "lstmBuyProbability": 0.0149,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GRANULES",
+      "companyName": "Granules India Limited",
+      "lastPrice": 569.9,
+      "lstmBuyProbability": 0.0148,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NORTHARC",
+      "companyName": "Northern Arc Capital Limited",
+      "lastPrice": 251.15,
+      "lstmBuyProbability": 0.0148,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CIPLA",
+      "companyName": "Cipla Limited",
+      "lastPrice": 1330,
+      "lstmBuyProbability": 0.0146,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AVTNPL",
+      "companyName": "AVT Natural Products Limited",
+      "lastPrice": 66.97,
+      "lstmBuyProbability": 0.0146,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CEIGALL",
+      "companyName": "Ceigall India Limited",
+      "lastPrice": 299.3,
+      "lstmBuyProbability": 0.0145,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SRGHFL",
+      "companyName": "SRG Housing Finance Limited",
+      "lastPrice": 269.5,
+      "lstmBuyProbability": 0.0145,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KINGFA",
+      "companyName": "Kingfa Science & Technology (India) Limited",
+      "lastPrice": 4374.6,
+      "lstmBuyProbability": 0.0142,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UNITEDTEA",
+      "companyName": "The United Nilgiri Tea Estates Company Limited",
+      "lastPrice": 497.55,
+      "lstmBuyProbability": 0.0141,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KEC",
+      "companyName": "KEC International Limited",
+      "lastPrice": 612.35,
+      "lstmBuyProbability": 0.0138,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SANDESH",
+      "companyName": "The Sandesh Limited",
+      "lastPrice": 1054.2,
+      "lstmBuyProbability": 0.0137,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BHARATRAS",
+      "companyName": "Bharat Rasayan Limited",
+      "lastPrice": 1745.6,
+      "lstmBuyProbability": 0.0136,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MASFIN",
+      "companyName": "MAS Financial Services Limited",
+      "lastPrice": 336.05,
+      "lstmBuyProbability": 0.0135,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDNIPPON",
+      "companyName": "India Nippon Electricals Limited",
+      "lastPrice": 794,
+      "lstmBuyProbability": 0.0132,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AUTOAXLES",
+      "companyName": "Automotive Axles Limited",
+      "lastPrice": 2000.7,
+      "lstmBuyProbability": 0.0132,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SANDHAR",
+      "companyName": "Sandhar Technologies Limited",
+      "lastPrice": 529.9,
+      "lstmBuyProbability": 0.0132,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TSFINV",
+      "companyName": "TSF INVESTMENTS LIMITED",
+      "lastPrice": 443.65,
+      "lstmBuyProbability": 0.0131,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUNDRMFAST",
+      "companyName": "Sundram Fasteners Limited",
+      "lastPrice": 940.15,
+      "lstmBuyProbability": 0.0131,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GICHSGFIN",
+      "companyName": "GIC Housing Finance Limited",
+      "lastPrice": 163.27,
+      "lstmBuyProbability": 0.013,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RESPONIND",
+      "companyName": "Responsive Industries Limited",
+      "lastPrice": 192.3,
+      "lstmBuyProbability": 0.0129,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GICRE",
+      "companyName": "General Insurance Corporation of India",
+      "lastPrice": 392.85,
+      "lstmBuyProbability": 0.0128,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ANANTRAJ",
+      "companyName": "Anant Raj Limited",
+      "lastPrice": 548.85,
+      "lstmBuyProbability": 0.0128,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AEROENTER",
+      "companyName": "Aeroflex Enterprises Limited",
+      "lastPrice": 80,
+      "lstmBuyProbability": 0.0128,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SRF",
+      "companyName": "SRF Limited",
+      "lastPrice": 2841.5,
+      "lstmBuyProbability": 0.0127,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PSB",
+      "companyName": "Punjab & Sind Bank",
+      "lastPrice": 27.42,
+      "lstmBuyProbability": 0.0127,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KAJARIACER",
+      "companyName": "Kajaria Ceramics Limited",
+      "lastPrice": 955.4,
+      "lstmBuyProbability": 0.0121,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ERIS",
+      "companyName": "Eris Lifesciences Limited",
+      "lastPrice": 1510.4,
+      "lstmBuyProbability": 0.012,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "OIL",
+      "companyName": "Oil India Limited",
+      "lastPrice": 474.85,
+      "lstmBuyProbability": 0.012,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DATAMATICS",
+      "companyName": "Datamatics Global Services Limited",
+      "lastPrice": 758.3,
+      "lstmBuyProbability": 0.0118,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WABAG",
+      "companyName": "VA Tech Wabag Limited",
+      "lastPrice": 1334.5,
+      "lstmBuyProbability": 0.0115,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CPCAP",
+      "companyName": "CP Capital Limited",
+      "lastPrice": 96.63,
+      "lstmBuyProbability": 0.0115,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EIMCOELECO",
+      "companyName": "Eimco Elecon (India) Limited",
+      "lastPrice": 1680,
+      "lstmBuyProbability": 0.0114,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ROSSELLIND",
+      "companyName": "Rossell India Limited",
+      "lastPrice": 44.88,
+      "lstmBuyProbability": 0.0112,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SCHAND",
+      "companyName": "S Chand And Company Limited",
+      "lastPrice": 159.58,
+      "lstmBuyProbability": 0.011,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "POLYMED",
+      "companyName": "Poly Medicure Limited",
+      "lastPrice": 1316.5,
+      "lstmBuyProbability": 0.0108,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SARDAEN",
+      "companyName": "Sarda Energy & Minerals Limited",
+      "lastPrice": 499.05,
+      "lstmBuyProbability": 0.0105,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ROSSARI",
+      "companyName": "Rossari Biotech Limited",
+      "lastPrice": 534.95,
+      "lstmBuyProbability": 0.0105,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RELIANCE",
+      "companyName": "Reliance Industries Limited",
+      "lastPrice": 1448.9,
+      "lstmBuyProbability": 0.0103,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JLHL",
+      "companyName": "Jupiter Life Line Hospitals Limited",
+      "lastPrice": 1255.3,
+      "lstmBuyProbability": 0.0101,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BSOFT",
+      "companyName": "BIRLASOFT LIMITED",
+      "lastPrice": 433.85,
+      "lstmBuyProbability": 0.0097,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HEG",
+      "companyName": "HEG Limited",
+      "lastPrice": 532,
+      "lstmBuyProbability": 0.0095,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GODREJCP",
+      "companyName": "Godrej Consumer Products Limited",
+      "lastPrice": 1204.3,
+      "lstmBuyProbability": 0.0093,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CONCOR",
+      "companyName": "Container Corporation of India Limited",
+      "lastPrice": 506.85,
+      "lstmBuyProbability": 0.0092,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "companyName": "UltraTech Cement Limited",
+      "lastPrice": 13029,
+      "lstmBuyProbability": 0.0089,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TATATECH",
+      "companyName": "Tata Technologies Limited",
+      "lastPrice": 614.75,
+      "lstmBuyProbability": 0.0089,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RUBYMILLS",
+      "companyName": "The Ruby Mills Limited",
+      "lastPrice": 212.64,
+      "lstmBuyProbability": 0.0089,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CYIENT",
+      "companyName": "Cyient Limited",
+      "lastPrice": 1017,
+      "lstmBuyProbability": 0.0089,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "companyName": "Shyam Metalics and Energy Limited",
+      "lastPrice": 896.15,
+      "lstmBuyProbability": 0.0088,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PNCINFRA",
+      "companyName": "PNC Infratech Limited",
+      "lastPrice": 220.16,
+      "lstmBuyProbability": 0.0088,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MANKIND",
+      "companyName": "Mankind Pharma Limited",
+      "lastPrice": 2079,
+      "lstmBuyProbability": 0.0087,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ACMESOLAR",
+      "companyName": "Acme Solar Holdings Limited",
+      "lastPrice": 223.96,
+      "lstmBuyProbability": 0.0086,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JAGRAN",
+      "companyName": "Jagran Prakashan Limited",
+      "lastPrice": 64.11,
+      "lstmBuyProbability": 0.0086,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MARATHON",
+      "companyName": "Marathon Nextgen Realty Limited",
+      "lastPrice": 495.4,
+      "lstmBuyProbability": 0.0085,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PROTEAN",
+      "companyName": "Protean eGov Technologies Limited",
+      "lastPrice": 651,
+      "lstmBuyProbability": 0.0085,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HDBFS",
+      "companyName": "HDB Financial Services Limited",
+      "lastPrice": 715,
+      "lstmBuyProbability": 0.0084,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MEDANTA",
+      "companyName": "Global Health Limited",
+      "lastPrice": 1148.6,
+      "lstmBuyProbability": 0.0083,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDIAGLYCO",
+      "companyName": "India Glycols Limited",
+      "lastPrice": 952.8,
+      "lstmBuyProbability": 0.0083,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ORIENTTECH",
+      "companyName": "Orient Technologies Limited",
+      "lastPrice": 335.15,
+      "lstmBuyProbability": 0.0083,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDOTHAI",
+      "companyName": "Indo Thai Securities Limited",
+      "lastPrice": 268.28,
+      "lstmBuyProbability": 0.0082,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SURAJEST",
+      "companyName": "Suraj Estate Developers Limited",
+      "lastPrice": 230.53,
+      "lstmBuyProbability": 0.0082,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JAGSNPHARM",
+      "companyName": "Jagsonpal Pharmaceuticals Limited",
+      "lastPrice": 178.86,
+      "lstmBuyProbability": 0.0082,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SAGILITY",
+      "companyName": "SAGILITY LIMITED",
+      "lastPrice": 48.48,
+      "lstmBuyProbability": 0.0081,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "companyName": "Oberoi Realty Limited",
+      "lastPrice": 1566.6,
+      "lstmBuyProbability": 0.0079,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "WINDLAS",
+      "companyName": "Windlas Biotech Limited",
+      "lastPrice": 797.8,
+      "lstmBuyProbability": 0.0078,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JKLAKSHMI",
+      "companyName": "JK Lakshmi Cement Limited",
+      "lastPrice": 716.05,
+      "lstmBuyProbability": 0.0078,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PATANJALI",
+      "companyName": "Patanjali Foods Limited",
+      "lastPrice": 523.15,
+      "lstmBuyProbability": 0.0077,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "REPCOHOME",
+      "companyName": "Repco Home Finance Limited",
+      "lastPrice": 412.9,
+      "lstmBuyProbability": 0.0076,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BRIGADE",
+      "companyName": "Brigade Enterprises Limited",
+      "lastPrice": 796.55,
+      "lstmBuyProbability": 0.0076,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "companyName": "The Federal Bank  Limited",
+      "lastPrice": 287.1,
+      "lstmBuyProbability": 0.0074,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SIRCA",
+      "companyName": "Sirca Paints India Limited",
+      "lastPrice": 478.2,
+      "lstmBuyProbability": 0.0074,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DBL",
+      "companyName": "Dilip Buildcon Limited",
+      "lastPrice": 453.4,
+      "lstmBuyProbability": 0.0074,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PRIMESECU",
+      "companyName": "Prime Securities Limited",
+      "lastPrice": 288,
+      "lstmBuyProbability": 0.0073,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DALMIASUG",
+      "companyName": "Dalmia Bharat Sugar and Industries Limited",
+      "lastPrice": 299.9,
+      "lstmBuyProbability": 0.0071,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AHLUCONT",
+      "companyName": "Ahluwalia Contracts (India) Limited",
+      "lastPrice": 909.9,
+      "lstmBuyProbability": 0.007,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HINDALCO",
+      "companyName": "Hindalco Industries Limited",
+      "lastPrice": 964.4,
+      "lstmBuyProbability": 0.0069,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HOMEFIRST",
+      "companyName": "Home First Finance Company India Limited",
+      "lastPrice": 1187.5,
+      "lstmBuyProbability": 0.0068,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GUJTHEM",
+      "companyName": "Gujarat Themis Biosyn Limited",
+      "lastPrice": 318.65,
+      "lstmBuyProbability": 0.0068,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ATUL",
+      "companyName": "Atul Limited",
+      "lastPrice": 6628.5,
+      "lstmBuyProbability": 0.0067,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HGINFRA",
+      "companyName": "H.G. Infra Engineering Limited",
+      "lastPrice": 672.25,
+      "lstmBuyProbability": 0.0066,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AURIONPRO",
+      "companyName": "Aurionpro Solutions Limited",
+      "lastPrice": 966.8,
+      "lstmBuyProbability": 0.0065,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TIMKEN",
+      "companyName": "Timken India Limited",
+      "lastPrice": 3120.8,
+      "lstmBuyProbability": 0.0065,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GLENMARK",
+      "companyName": "Glenmark Pharmaceuticals Limited",
+      "lastPrice": 2034.5,
+      "lstmBuyProbability": 0.0065,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BLISSGVS",
+      "companyName": "Bliss GVS Pharma Limited",
+      "lastPrice": 218.2,
+      "lstmBuyProbability": 0.0064,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GLAND",
+      "companyName": "Gland Pharma Limited",
+      "lastPrice": 1816,
+      "lstmBuyProbability": 0.0063,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ISGEC",
+      "companyName": "Isgec Heavy Engineering Limited",
+      "lastPrice": 886.95,
+      "lstmBuyProbability": 0.0063,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PPL",
+      "companyName": "Prakash Pipes Limited",
+      "lastPrice": 220.45,
+      "lstmBuyProbability": 0.0063,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NAHARPOLY",
+      "companyName": "Nahar Poly Films Limited",
+      "lastPrice": 257.28,
+      "lstmBuyProbability": 0.0062,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NITIRAJ",
+      "companyName": "Nitiraj Engineers Limited",
+      "lastPrice": 182.32,
+      "lstmBuyProbability": 0.0061,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "METROPOLIS",
+      "companyName": "Metropolis Healthcare Limited",
+      "lastPrice": 1987.4,
+      "lstmBuyProbability": 0.006,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GUJGASLTD",
+      "companyName": "Gujarat Gas Limited",
+      "lastPrice": 425.35,
+      "lstmBuyProbability": 0.0059,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "COSMOFIRST",
+      "companyName": "COSMO FIRST LIMITED",
+      "lastPrice": 700,
+      "lstmBuyProbability": 0.0058,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "companyName": "The Phoenix Mills Limited",
+      "lastPrice": 1779,
+      "lstmBuyProbability": 0.0056,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NEULANDLAB",
+      "companyName": "Neuland Laboratories Limited",
+      "lastPrice": 12960,
+      "lstmBuyProbability": 0.0055,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CARTRADE",
+      "companyName": "Cartrade Tech Limited",
+      "lastPrice": 2128.6,
+      "lstmBuyProbability": 0.0054,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DEEPAKFERT",
+      "companyName": "Deepak Fertilizers and Petrochemicals Corporation Limited",
+      "lastPrice": 1044.5,
+      "lstmBuyProbability": 0.0053,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IPCALAB",
+      "companyName": "IPCA Laboratories Limited",
+      "lastPrice": 1472.9,
+      "lstmBuyProbability": 0.0053,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JKIL",
+      "companyName": "J.Kumar Infraprojects Limited",
+      "lastPrice": 560.85,
+      "lstmBuyProbability": 0.0052,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INDIANCARD",
+      "companyName": "Indian Card Clothing Company Limited",
+      "lastPrice": 231.57,
+      "lstmBuyProbability": 0.0052,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "IIFL",
+      "companyName": "IIFL Finance Limited",
+      "lastPrice": 523,
+      "lstmBuyProbability": 0.0051,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BANARISUG",
+      "companyName": "Bannari Amman Sugars Limited",
+      "lastPrice": 3595.6,
+      "lstmBuyProbability": 0.0051,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CHEVIOT",
+      "companyName": "Cheviot Company Limited",
+      "lastPrice": 1073,
+      "lstmBuyProbability": 0.005,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PTC",
+      "companyName": "PTC India Limited",
+      "lastPrice": 185.38,
+      "lstmBuyProbability": 0.005,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FCL",
+      "companyName": "Fineotex Chemical Limited",
+      "lastPrice": 23.93,
+      "lstmBuyProbability": 0.005,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SRHHYPOLTD",
+      "companyName": "Sree Rayalaseema Hi-Strength Hypo Limited",
+      "lastPrice": 500.3,
+      "lstmBuyProbability": 0.0049,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "companyName": "Aurobindo Pharma Limited",
+      "lastPrice": 1157.9,
+      "lstmBuyProbability": 0.0049,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SANSERA",
+      "companyName": "Sansera Engineering Limited",
+      "lastPrice": 2229.4,
+      "lstmBuyProbability": 0.0048,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CAPITALSFB",
+      "companyName": "Capital Small Finance Bank Limited",
+      "lastPrice": 270.9,
+      "lstmBuyProbability": 0.0047,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHREECEM",
+      "companyName": "SHREE CEMENT LIMITED",
+      "lastPrice": 26340,
+      "lstmBuyProbability": 0.0047,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HAPPSTMNDS",
+      "companyName": "Happiest Minds Technologies Limited",
+      "lastPrice": 380.7,
+      "lstmBuyProbability": 0.0047,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UNIVCABLES",
+      "companyName": "Universal Cables Limited",
+      "lastPrice": 700.1,
+      "lstmBuyProbability": 0.0046,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SONACOMS",
+      "companyName": "Sona BLW Precision Forgings Limited",
+      "lastPrice": 532.8,
+      "lstmBuyProbability": 0.0045,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "companyName": "Max Healthcare Institute Limited",
+      "lastPrice": 1062.9,
+      "lstmBuyProbability": 0.0045,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PNBHOUSING",
+      "companyName": "PNB Housing Finance Limited",
+      "lastPrice": 852.85,
+      "lstmBuyProbability": 0.0044,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RPTECH",
+      "companyName": "Rashi Peripherals Limited",
+      "lastPrice": 371.8,
+      "lstmBuyProbability": 0.0044,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KAYNES",
+      "companyName": "Kaynes Technology India Limited",
+      "lastPrice": 4086.6,
+      "lstmBuyProbability": 0.0044,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RAMCOIND",
+      "companyName": "Ramco Industries Limited",
+      "lastPrice": 319.7,
+      "lstmBuyProbability": 0.0042,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BIKAJI",
+      "companyName": "Bikaji Foods International Limited",
+      "lastPrice": 654.3,
+      "lstmBuyProbability": 0.0042,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INSECTICID",
+      "companyName": "Insecticides (India) Limited",
+      "lastPrice": 616.75,
+      "lstmBuyProbability": 0.0041,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "INOXWIND",
+      "companyName": "Inox Wind Limited",
+      "lastPrice": 109.32,
+      "lstmBuyProbability": 0.004,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "KEYFINSERV",
+      "companyName": "Keynote Financial Services Limited",
+      "lastPrice": 300.85,
+      "lstmBuyProbability": 0.004,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JPOLYINVST",
+      "companyName": "Jindal Poly Investment and Finance Company Limited",
+      "lastPrice": 1100.85,
+      "lstmBuyProbability": 0.004,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BALAMINES",
+      "companyName": "Balaji Amines Limited",
+      "lastPrice": 1105.2,
+      "lstmBuyProbability": 0.0039,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GNFC",
+      "companyName": "Gujarat Narmada Valley Fertilizers and Chemicals Limited",
+      "lastPrice": 469.9,
+      "lstmBuyProbability": 0.0038,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "YATHARTH",
+      "companyName": "Yatharth Hospital & Trauma Care Services Limited",
+      "lastPrice": 694.2,
+      "lstmBuyProbability": 0.0037,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SAREGAMA",
+      "companyName": "Saregama India Limited",
+      "lastPrice": 354.65,
+      "lstmBuyProbability": 0.0035,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TATACAP",
+      "companyName": "Tata Capital Limited",
+      "lastPrice": 356.9,
+      "lstmBuyProbability": 0.0035,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SHILPAMED",
+      "companyName": "Shilpa Medicare Limited",
+      "lastPrice": 323.15,
+      "lstmBuyProbability": 0.0034,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BALAJITELE",
+      "companyName": "Balaji Telefilms Limited",
+      "lastPrice": 93.02,
+      "lstmBuyProbability": 0.0034,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SMSPHARMA",
+      "companyName": "SMS Pharmaceuticals Limited",
+      "lastPrice": 350.8,
+      "lstmBuyProbability": 0.0033,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TFCILTD",
+      "companyName": "Tourism Finance Corporation of India Limited",
+      "lastPrice": 74.28,
+      "lstmBuyProbability": 0.0031,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SILINV",
+      "companyName": "SIL Investments Limited",
+      "lastPrice": 455.3,
+      "lstmBuyProbability": 0.003,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "DMART",
+      "companyName": "Avenue Supermarts Limited",
+      "lastPrice": 3963,
+      "lstmBuyProbability": 0.003,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PCJEWELLER",
+      "companyName": "PC Jeweller Limited",
+      "lastPrice": 10.14,
+      "lstmBuyProbability": 0.0029,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "VRAJ",
+      "companyName": "Vraj Iron and Steel Limited",
+      "lastPrice": 133.64,
+      "lstmBuyProbability": 0.0029,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RATEGAIN",
+      "companyName": "Rategain Travel Technologies Limited",
+      "lastPrice": 571.1,
+      "lstmBuyProbability": 0.0028,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GSFC",
+      "companyName": "Gujarat State Fertilizers & Chemicals Limited",
+      "lastPrice": 177.51,
+      "lstmBuyProbability": 0.0028,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ADVENZYMES",
+      "companyName": "Advanced Enzyme Technologies Limited",
+      "lastPrice": 306.1,
+      "lstmBuyProbability": 0.0028,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CONSOFINVT",
+      "companyName": "Consolidated Finvest & Holdings Limited",
+      "lastPrice": 239.8,
+      "lstmBuyProbability": 0.0028,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NILAINFRA",
+      "companyName": "Nila Infrastructures Limited",
+      "lastPrice": 8.24,
+      "lstmBuyProbability": 0.0026,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "STALLION",
+      "companyName": "Stallion India Fluorochemicals Limited",
+      "lastPrice": 173.85,
+      "lstmBuyProbability": 0.0024,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MODIS",
+      "companyName": "Modis Navnirman Limited",
+      "lastPrice": 328.75,
+      "lstmBuyProbability": 0.0024,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "FORTIS",
+      "companyName": "Fortis Healthcare Limited",
+      "lastPrice": 928.55,
+      "lstmBuyProbability": 0.0023,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UCOBANK",
+      "companyName": "UCO Bank",
+      "lastPrice": 28.7,
+      "lstmBuyProbability": 0.0023,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CUPID",
+      "companyName": "Cupid Limited",
+      "lastPrice": 429.25,
+      "lstmBuyProbability": 0.0023,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ZAGGLE",
+      "companyName": "Zaggle Prepaid Ocean Services Limited",
+      "lastPrice": 304.2,
+      "lstmBuyProbability": 0.0022,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CROMPTON",
+      "companyName": "Crompton Greaves Consumer Electricals Limited",
+      "lastPrice": 264.4,
+      "lstmBuyProbability": 0.0022,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SYRMA",
+      "companyName": "Syrma SGS Technology Limited",
+      "lastPrice": 874.2,
+      "lstmBuyProbability": 0.0022,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AEROFLEX",
+      "companyName": "Aeroflex Industries Limited",
+      "lastPrice": 193.24,
+      "lstmBuyProbability": 0.002,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SBFC",
+      "companyName": "SBFC Finance Limited",
+      "lastPrice": 98.09,
+      "lstmBuyProbability": 0.002,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RUBFILA",
+      "companyName": "Rubfila International Limited",
+      "lastPrice": 71,
+      "lstmBuyProbability": 0.002,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EXCELINDUS",
+      "companyName": "Excel Industries Limited",
+      "lastPrice": 972.85,
+      "lstmBuyProbability": 0.0019,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UYFINCORP",
+      "companyName": "U. Y. Fincorp Limited",
+      "lastPrice": 14.55,
+      "lstmBuyProbability": 0.0018,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "HINDCOMPOS",
+      "companyName": "Hindustan Composites Limited",
+      "lastPrice": 436.9,
+      "lstmBuyProbability": 0.0017,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "PARAS",
+      "companyName": "Paras Defence and Space Technologies Limited",
+      "lastPrice": 651.75,
+      "lstmBuyProbability": 0.0016,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "RALLIS",
+      "companyName": "Rallis India Limited",
+      "lastPrice": 267.5,
+      "lstmBuyProbability": 0.0016,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "NAUKRI",
+      "companyName": "Info Edge (India) Limited",
+      "lastPrice": 1149.3,
+      "lstmBuyProbability": 0.0015,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "companyName": "Ambuja Cements Limited",
+      "lastPrice": 532.85,
+      "lstmBuyProbability": 0.0015,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BAJAJINDEF",
+      "companyName": "Indef Manufacturing Limited",
+      "lastPrice": 269.7,
+      "lstmBuyProbability": 0.0015,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ANUHPHR",
+      "companyName": "Anuh Pharma Limited",
+      "lastPrice": 81.74,
+      "lstmBuyProbability": 0.0015,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ROTO",
+      "companyName": "Roto Pumps Limited",
+      "lastPrice": 65.23,
+      "lstmBuyProbability": 0.0015,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JSFB",
+      "companyName": "Jana Small Finance Bank Limited",
+      "lastPrice": 395.9,
+      "lstmBuyProbability": 0.0014,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "EXCELSOFT",
+      "companyName": "Excelsoft Technologies Limited",
+      "lastPrice": 93.05,
+      "lstmBuyProbability": 0.0014,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "UNIECOM",
+      "companyName": "Unicommerce Esolutions Limited",
+      "lastPrice": 99.62,
+      "lstmBuyProbability": 0.0013,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ELLEN",
+      "companyName": "Ellenbarrie Industrial Gases Limited",
+      "lastPrice": 249.7,
+      "lstmBuyProbability": 0.0013,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ZEEL",
+      "companyName": "Zee Entertainment Enterprises Limited",
+      "lastPrice": 93.72,
+      "lstmBuyProbability": 0.0013,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "MOTISONS",
+      "companyName": "Motisons Jewellers Limited",
+      "lastPrice": 16.01,
+      "lstmBuyProbability": 0.0012,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "SUMMITSEC",
+      "companyName": "Summit Securities Limited",
+      "lastPrice": 1788.1,
+      "lstmBuyProbability": 0.0012,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "GRAPHITE",
+      "companyName": "Graphite India Limited",
+      "lastPrice": 670.15,
+      "lstmBuyProbability": 0.0011,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "BAJAJHFL",
+      "companyName": "Bajaj Housing Finance Limited",
+      "lastPrice": 90.39,
+      "lstmBuyProbability": 0.001,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "AETHER",
+      "companyName": "Aether Industries Limited",
+      "lastPrice": 966.4,
+      "lstmBuyProbability": 0.001,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "CORONA",
+      "companyName": "CORONA Remedies Limited",
+      "lastPrice": 1614.1,
+      "lstmBuyProbability": 0.0008,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "companyName": "ITC Hotels Limited",
+      "lastPrice": 184.68,
+      "lstmBuyProbability": 0.0008,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "TENNIND",
+      "companyName": "Tenneco Clean Air India Limited",
+      "lastPrice": 576.15,
+      "lstmBuyProbability": 0.0007,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    },
+    {
+      "symbol": "JIOFIN",
+      "companyName": "Jio Financial Services Limited",
+      "lastPrice": 267.55,
+      "lstmBuyProbability": 0.0007,
+      "classification": "SELL",
+      "inferredLabel": "LOW_SCORE",
+      "model": "LSTM"
+    }
+  ]
+}

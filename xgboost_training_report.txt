@@ -1,0 +1,62 @@
+XGBoost Good-Buy Model Training Report
+Generated UTC: 2026-03-17T06:05:01.364794+00:00
+Input file: C:\Anil\Dev\Stock_Project\NSE_Fundamentals_News_2026-03-16.xlsx
+Rows used for training: 2442
+Positive quantile threshold: 0.65
+Investment score threshold: 0.579049
+Positive class count: 855
+Negative class count: 1587
+
+Search iterations: 24
+CV folds: 4
+Selected probability threshold: 0.3485
+
+Metrics (test split)
+{
+  "accuracy": 0.950920245398773,
+  "precision": 0.8848167539267016,
+  "recall": 0.9883040935672515,
+  "f1": 0.9337016574585635,
+  "roc_auc": 0.997480598771562,
+  "average_precision": 0.99567770233797,
+  "confusion_matrix": [
+    [
+      296,
+      22
+    ],
+    [
+      2,
+      169
+    ]
+  ],
+  "selected_threshold": 0.34850218892097473,
+  "validation_threshold_stats": {
+    "precision": 0.9115646258503401,
+    "recall": 0.9781021897810219,
+    "f1": 0.943661971830986
+  },
+  "cv_best_score": 0.9933708357280513,
+  "cv_best_params": {
+    "model__subsample": 0.7,
+    "model__reg_lambda": 4.0,
+    "model__reg_alpha": 0.6,
+    "model__n_estimators": 500,
+    "model__min_child_weight": 4,
+    "model__max_depth": 6,
+    "model__learning_rate": 0.05,
+    "model__gamma": 0.2,
+    "model__colsample_bytree": 0.75
+  },
+  "validation_rows": 391,
+  "test_rows": 489
+}
+
+Classification report
+              precision    recall  f1-score   support
+
+           0     0.9933    0.9308    0.9610       318
+           1     0.8848    0.9883    0.9337       171
+
+    accuracy                         0.9509       489
+   macro avg     0.9391    0.9596    0.9474       489
+weighted avg     0.9554    0.9509    0.9515       489
